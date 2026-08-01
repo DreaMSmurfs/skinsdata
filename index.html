@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coffre à skins</title>
+<title>Skin Vault</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -265,7 +265,7 @@
 <div class="wrap">
 
   <header>
-    <h1>Coffre <span>à skins</span></h1>
+    <h1>Skin <span>Vault</span></h1>
     <div class="totals">
       <div>
         <div class="num" id="total-skins">–</div>
@@ -273,13 +273,13 @@
       </div>
       <div>
         <div class="num" id="total-accounts">–</div>
-        <div class="lbl">Comptes</div>
+        <div class="lbl">Accounts</div>
       </div>
     </div>
   </header>
 
   <div class="controls">
-    <input id="search" type="text" placeholder="Rechercher un skin ou un compte..." />
+    <input id="search" type="text" placeholder="Search a skin or an account..." />
     <div class="chip" data-rarity="LEGENDARY">Legendary</div>
     <div class="chip" data-rarity="EPIC">Epic</div>
     <div class="chip" data-rarity="MYTHIC">Mythic</div>
@@ -290,7 +290,7 @@
 
   <div id="content"></div>
 
-  <footer>Généré depuis skins_shards.json</footer>
+  <footer>Generated from skins_shards.json</footer>
 </div>
 
 <script>
@@ -335,7 +335,7 @@ function render() {
       </div>`;
     }).join('');
 
-    html += `<div class="account">
+    html += `<div class="account open">
       <div class="account-head" onclick="this.parentElement.classList.toggle('open')">
         <span class="account-id"><span class="hash">#</span>${escapeHtml(String(account.id))}</span>
         <div class="account-meta">
@@ -350,7 +350,7 @@ function render() {
   document.getElementById('total-skins').textContent = totalSkins;
   document.getElementById('total-accounts').textContent = allData.length;
 
-  content.innerHTML = html || '<div class="empty">Aucun skin ne correspond à ta recherche.</div>';
+  content.innerHTML = html || '<div class="empty">No skin matches your search.</div>';
 }
 
 function escapeHtml(str) {
@@ -387,10 +387,10 @@ fetch('skins_shards.json')
   .catch(() => {
     document.getElementById('content').innerHTML = `
       <div class="error">
-        Impossible de charger <code>skins_shards.json</code>.<br>
-        Vérifie que ce fichier est placé dans le même dossier que <code>index.html</code>,
-        puis ouvre la page via un serveur local ou GitHub Pages
-        (ouvrir le fichier directement en double-clic ne fonctionne pas à cause des restrictions du navigateur).
+        Couldn't load <code>skins_shards.json</code>.<br>
+        Make sure this file sits in the same folder as <code>index.html</code>,
+        then open the page through a local server or GitHub Pages
+        (opening the file by double-clicking won't work due to browser restrictions).
       </div>`;
   });
 </script>
