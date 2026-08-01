@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffre à skins</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0B0E14;
+    --panel: #12161F;
+    --panel-hover: #171C27;
+    --border: #1F2530;
+    --text: #ECE9E2;
+    --muted: #7C8494;
+    --muted-2: #4B5262;
+
+    --r-default: #6B7280;
+    --r-default-bg: rgba(107,114,128,0.12);
+    --r-epic: #A374F0;
+    --r-epic-bg: rgba(163,116,240,0.12);
+    --r-legendary: #F0A93C;
+    --r-legendary-bg: rgba(240,169,60,0.12);
+    --r-ultimate: #E0483F;
+    --r-ultimate-bg: rgba(224,72,63,0.12);
+    --r-mythic: #E85FC7;
+    --r-mythic-bg: rgba(232,95,199,0.12);
+    --r-exalted: #16C7B0;
+    --r-exalted-bg: rgba(22,199,176,0.12);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 5rem;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  h1 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 2.4rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1.05;
+  }
+
+  h1 span {
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .totals {
+    display: flex;
+    gap: 2rem;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .totals div { text-align: right; }
+
+  .totals .num {
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+
+  .totals .lbl {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+  }
+
+  input#search {
+    flex: 1;
+    min-width: 220px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 0.65rem 0.9rem;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+  }
+
+  input#search::placeholder { color: var(--muted-2); }
+  input#search:focus { border-color: var(--muted); }
+
+  .chip {
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--muted);
+    padding: 0.55rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    user-select: none;
+    transition: border-color 0.15s, color 0.15s;
+  }
+
+  .chip[data-active="true"] {
+    color: var(--text);
+    border-color: var(--muted);
+  }
+
+  .account {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 0.9rem;
+    overflow: hidden;
+  }
+
+  .account-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1.2rem;
+    cursor: pointer;
+  }
+
+  .account-head:hover { background: var(--panel-hover); }
+
+  .account-id {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+
+  .account-id .hash { color: var(--muted-2); }
+
+  .account-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+  }
+
+  .count-pill {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+
+  .chevron {
+    color: var(--muted);
+    transition: transform 0.2s;
+    font-size: 0.7rem;
+  }
+
+  .account.open .chevron { transform: rotate(90deg); }
+
+  .skins {
+    display: none;
+    padding: 0.3rem 1.2rem 1rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .account.open .skins { display: block; }
+
+  .skin-row {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.5rem 0.2rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.88rem;
+  }
+
+  .skin-row:last-child { border-bottom: none; }
+
+  .gem {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    transform: rotate(45deg);
+    border-radius: 1px;
+  }
+
+  .skin-name { flex: 1; }
+
+  .rarity-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+  }
+
+  .rarity-DEFAULT .gem { background: var(--r-default); }
+  .rarity-DEFAULT .rarity-tag { background: var(--r-default-bg); color: var(--r-default); }
+
+  .rarity-EPIC .gem { background: var(--r-epic); }
+  .rarity-EPIC .rarity-tag { background: var(--r-epic-bg); color: var(--r-epic); }
+
+  .rarity-LEGENDARY .gem { background: var(--r-legendary); }
+  .rarity-LEGENDARY .rarity-tag { background: var(--r-legendary-bg); color: var(--r-legendary); }
+
+  .rarity-ULTIMATE .gem { background: var(--r-ultimate); }
+  .rarity-ULTIMATE .rarity-tag { background: var(--r-ultimate-bg); color: var(--r-ultimate); }
+
+  .rarity-MYTHIC .gem { background: var(--r-mythic); }
+  .rarity-MYTHIC .rarity-tag { background: var(--r-mythic-bg); color: var(--r-mythic); }
+
+  .rarity-EXALTED .gem { background: var(--r-exalted); }
+  .rarity-EXALTED .rarity-tag { background: var(--r-exalted-bg); color: var(--r-exalted); }
+
+  .empty, .error {
+    text-align: center;
+    color: var(--muted);
+    padding: 3rem 1rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .error code {
+    background: var(--panel);
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  footer {
+    margin-top: 2.5rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--muted-2);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Coffre <span>à skins</span></h1>
+    <div class="totals">
+      <div>
+        <div class="num" id="total-skins">–</div>
+        <div class="lbl">Skins</div>
+      </div>
+      <div>
+        <div class="num" id="total-accounts">–</div>
+        <div class="lbl">Comptes</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input id="search" type="text" placeholder="Rechercher un skin ou un compte..." />
+    <div class="chip" data-rarity="LEGENDARY">Legendary</div>
+    <div class="chip" data-rarity="EPIC">Epic</div>
+    <div class="chip" data-rarity="MYTHIC">Mythic</div>
+    <div class="chip" data-rarity="ULTIMATE">Ultimate</div>
+    <div class="chip" data-rarity="EXALTED">Exalted</div>
+    <div class="chip" data-rarity="DEFAULT">Default</div>
+  </div>
+
+  <div id="content"></div>
+
+  <footer>Généré depuis skins_shards.json</footer>
+</div>
+
+<script>
+const RARITY_ORDER = ["EXALTED", "MYTHIC", "ULTIMATE", "LEGENDARY", "EPIC", "DEFAULT"];
+let activeRarities = new Set();
+let allData = [];
+
+function rarityRank(r) {
+  const i = RARITY_ORDER.indexOf((r || "DEFAULT").toUpperCase());
+  return i === -1 ? RARITY_ORDER.length : i;
+}
+
+function render() {
+  const content = document.getElementById('content');
+  const query = document.getElementById('search').value.trim().toLowerCase();
+
+  let totalSkins = 0;
+  let html = '';
+
+  allData.forEach(account => {
+    const idMatch = String(account.id).toLowerCase().includes(query);
+
+    let skins = account.skins_shards.filter(([name, rarity]) => {
+      const r = (rarity || "DEFAULT").toUpperCase();
+      if (activeRarities.size > 0 && !activeRarities.has(r)) return false;
+      if (!query) return true;
+      return idMatch || name.toLowerCase().includes(query);
+    });
+
+    skins.sort((a, b) => rarityRank(a[1]) - rarityRank(b[1]) || a[0].localeCompare(b[0]));
+
+    if (skins.length === 0) return;
+
+    totalSkins += skins.length;
+
+    const rows = skins.map(([name, rarity]) => {
+      const r = (rarity || "DEFAULT").toUpperCase();
+      return `<div class="skin-row rarity-${r}">
+        <span class="gem"></span>
+        <span class="skin-name">${escapeHtml(name)}</span>
+        <span class="rarity-tag">${r}</span>
+      </div>`;
+    }).join('');
+
+    html += `<div class="account">
+      <div class="account-head" onclick="this.parentElement.classList.toggle('open')">
+        <span class="account-id"><span class="hash">#</span>${escapeHtml(String(account.id))}</span>
+        <div class="account-meta">
+          <span class="count-pill">${skins.length} skin${skins.length > 1 ? 's' : ''}</span>
+          <span class="chevron">&#9656;</span>
+        </div>
+      </div>
+      <div class="skins">${rows}</div>
+    </div>`;
+  });
+
+  document.getElementById('total-skins').textContent = totalSkins;
+  document.getElementById('total-accounts').textContent = allData.length;
+
+  content.innerHTML = html || '<div class="empty">Aucun skin ne correspond à ta recherche.</div>';
+}
+
+function escapeHtml(str) {
+  const d = document.createElement('div');
+  d.textContent = str;
+  return d.innerHTML;
+}
+
+document.getElementById('search').addEventListener('input', render);
+
+document.querySelectorAll('.chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    const r = chip.dataset.rarity;
+    if (activeRarities.has(r)) {
+      activeRarities.delete(r);
+      chip.dataset.active = "false";
+    } else {
+      activeRarities.add(r);
+      chip.dataset.active = "true";
+    }
+    render();
+  });
+});
+
+fetch('skins_shards.json')
+  .then(res => {
+    if (!res.ok) throw new Error('fichier introuvable');
+    return res.json();
+  })
+  .then(data => {
+    allData = data;
+    render();
+  })
+  .catch(() => {
+    document.getElementById('content').innerHTML = `
+      <div class="error">
+        Impossible de charger <code>skins_shards.json</code>.<br>
+        Vérifie que ce fichier est placé dans le même dossier que <code>index.html</code>,
+        puis ouvre la page via un serveur local ou GitHub Pages
+        (ouvrir le fichier directement en double-clic ne fonctionne pas à cause des restrictions du navigateur).
+      </div>`;
+  });
+</script>
+</body>
+</html>
