@@ -1,99 +1,5 @@
 [
   {
-    "id": 50,
-    "skins_shards": [
-      [
-        "High Noon Urgot",
-        "EPIC"
-      ],
-      [
-        "Guardian of the Sands Rammus",
-        "DEFAULT"
-      ],
-      [
-        "K/DA Evelynn",
-        "EPIC"
-      ],
-      [
-        "Coven Nami",
-        "LEGENDARY"
-      ],
-      [
-        "Waterloo Miss Fortune",
-        "DEFAULT"
-      ],
-      [
-        "La Ilusión Gnar",
-        "EPIC"
-      ],
-      [
-        "Forsaken Jayce",
-        "EPIC"
-      ],
-      [
-        "Blood Moon Master Yi",
-        "EPIC"
-      ],
-      [
-        "Blackthorn Morgana",
-        "EPIC"
-      ],
-      [
-        "Fuzz Fizz",
-        "EPIC"
-      ],
-      [
-        "Star Guardian Lux",
-        "EPIC"
-      ],
-      [
-        "Faerie Court Ezreal",
-        "EPIC"
-      ],
-      [
-        "Space Groove Nami",
-        "EPIC"
-      ],
-      [
-        "Majestic Empress Morgana",
-        "EPIC"
-      ],
-      [
-        "Withered Rose Zeri",
-        "EPIC"
-      ],
-      [
-        "Blackfrost Alistar",
-        "EPIC"
-      ],
-      [
-        "Cosmic Charger Hecarim",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 391,
-    "skins_shards": [
-      [
-        "Star Guardian Lux",
-        "EPIC"
-      ],
-      [
-        "Nightbringer Vladimir",
-        "EPIC"
-      ],
-      [
-        "Augmented Singed",
-        "DEFAULT"
-      ],
-      [
-        "Guardian of the Sands Xerath",
-        "EPIC"
-      ]
-    ]
-  },
-  {
     "id": 394,
     "skins_shards": [
       [
@@ -118,362 +24,6 @@
       ],
       [
         "Challenger Ahri",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 395,
-    "skins_shards": [
-      [
-        "Arcane Professor Heimerdinger",
-        "EPIC"
-      ],
-      [
-        "Worlds 2020 LeBlanc",
-        "EPIC"
-      ],
-      [
-        "Pulsefire Twisted Fate",
-        "EPIC"
-      ],
-      [
-        "Spirit Blossom Springs Teemo",
-        "EPIC"
-      ],
-      [
-        "Snow Day Ziggs",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 400,
-    "skins_shards": [
-      [
-        "Spirit Blossom Riven",
-        "EPIC"
-      ],
-      [
-        "Risen Fiddlesticks",
-        "EPIC"
-      ],
-      [
-        "Galactic Azir",
-        "DEFAULT"
-      ],
-      [
-        "Pandemonium Kindred",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 402,
-    "skins_shards": [
-      [
-        "Sorceress Lux",
-        "DEFAULT"
-      ],
-      [
-        "Vandal Twitch",
-        "DEFAULT"
-      ],
-      [
-        "Zombie Slayer Jinx",
-        "EPIC"
-      ],
-      [
-        "DRX Ashe",
-        "EPIC"
-      ],
-      [
-        "Headhunter Master Yi",
-        "DEFAULT"
-      ],
-      [
-        "Fright Night Annie",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 408,
-    "skins_shards": [
-      [
-        "Oktoberfest Gragas",
-        "DEFAULT"
-      ],
-      [
-        "Galaxy Slayer Zed",
-        "LEGENDARY"
-      ],
-      [
-        "Shockblade Zed",
-        "DEFAULT"
-      ],
-      [
-        "Lunar Guardian Warwick",
-        "EPIC"
-      ],
-      [
-        "Winter Wonder Soraka",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 412,
-    "skins_shards": [
-      [
-        "Silverfang Akali",
-        "DEFAULT"
-      ],
-      [
-        "Battle Academia Wukong",
-        "EPIC"
-      ],
-      [
-        "Demon Vi",
-        "EPIC"
-      ],
-      [
-        "Reignited Worlds 2012 Riven",
-        "DEFAULT"
-      ],
-      [
-        "Vandal Jax",
-        "DEFAULT"
-      ],
-      [
-        "Glacial Olaf",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 415,
-    "skins_shards": [
-      [
-        "Blood Moon Fiddlesticks",
-        "EPIC"
-      ],
-      [
-        "Soul Fighter Sett",
-        "EPIC"
-      ],
-      [
-        "Piltover Customs Heimerdinger",
-        "DEFAULT"
-      ],
-      [
-        "FPX Lee Sin",
-        "EPIC"
-      ],
-      [
-        "Broken Covenant Rakan",
-        "EPIC"
-      ],
-      [
-        "Heartache Amumu",
-        "EPIC"
-      ],
-      [
-        "Surfer Singed",
-        "DEFAULT"
-      ],
-      [
-        "Coin Emperor Tahm Kench",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 419,
-    "skins_shards": [
-      [
-        "Vandal Gragas",
-        "DEFAULT"
-      ],
-      [
-        "Tango Twisted Fate",
-        "DEFAULT"
-      ],
-      [
-        "Festival Queen Anivia",
-        "DEFAULT"
-      ],
-      [
-        "Cosmic Destiny Nami",
-        "EPIC"
-      ],
-      [
-        "Heavenscale Kai'Sa",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 423,
-    "skins_shards": [
-      [
-        "Mythmaker Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Battlecast Nasus",
-        "EPIC"
-      ],
-      [
-        "Dragonmancer Kassadin",
-        "EPIC"
-      ],
-      [
-        "Shockblade Kassadin",
-        "EPIC"
-      ],
-      [
-        "Empyrean Jax",
-        "EPIC"
-      ],
-      [
-        "Fae Dragon Ashe",
-        "EPIC"
-      ],
-      [
-        "Battlecast Xerath",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 430,
-    "skins_shards": [
-      [
-        "Battle Academia Yone",
-        "EPIC"
-      ],
-      [
-        "Pajama Guardian Cosplay Urgot",
-        "EPIC"
-      ],
-      [
-        "Street Demons Dr. Mundo",
-        "EPIC"
-      ],
-      [
-        "Dawnbringer Morgana",
-        "EPIC"
-      ],
-      [
-        "Pengu Cosplay Tristana",
-        "EPIC"
-      ],
-      [
-        "Spirit Blossom Darius",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 431,
-    "skins_shards": [
-      [
-        "Coven Nami",
-        "LEGENDARY"
-      ],
-      [
-        "Immortal Journey Zed",
-        "EPIC"
-      ],
-      [
-        "Firefang Warwick",
-        "DEFAULT"
-      ],
-      [
-        "Faerie Court Seraphine",
-        "EPIC"
-      ],
-      [
-        "Nottingham Ezreal",
-        "DEFAULT"
-      ],
-      [
-        "Dark Star Kai'Sa",
-        "EPIC"
-      ],
-      [
-        "Coven Syndra",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 438,
-    "skins_shards": [
-      [
-        "Praetorian Fiddlesticks",
-        "EPIC"
-      ],
-      [
-        "Pool Party Leona",
-        "DEFAULT"
-      ],
-      [
-        "Music Fan Gragas",
-        "EPIC"
-      ],
-      [
-        "Urfrider Corki",
-        "DEFAULT"
-      ],
-      [
-        "Order of the Lotus Irelia",
-        "DEFAULT"
-      ],
-      [
-        "Infernal Karthus",
-        "EPIC"
-      ],
-      [
-        "Officer Vi",
-        "DEFAULT"
-      ],
-      [
-        "Cosmic Enchantress Lulu",
-        "EPIC"
-      ],
-      [
-        "La Ilusión Ziggs",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 441,
-    "skins_shards": [
-      [
-        "Mecha Kingdoms Wukong",
-        "EPIC"
-      ],
-      [
-        "Pool Party Taric",
-        "EPIC"
-      ],
-      [
-        "Soul Fighter Viego",
-        "LEGENDARY"
-      ],
-      [
-        "Blood Moon Twisted Fate",
-        "EPIC"
-      ],
-      [
-        "Cosmic Hunter Varus",
-        "EPIC"
-      ],
-      [
-        "Frostfire Annie",
         "DEFAULT"
       ]
     ]
@@ -512,275 +62,6 @@
     ]
   },
   {
-    "id": 459,
-    "skins_shards": [
-      [
-        "Surprise Party Fiddlesticks",
-        "LEGENDARY"
-      ],
-      [
-        "Coven LeBlanc",
-        "EPIC"
-      ],
-      [
-        "Super Galaxy Elise",
-        "EPIC"
-      ],
-      [
-        "Dragonslayer Trundle",
-        "EPIC"
-      ],
-      [
-        "Death Sworn Zed",
-        "EPIC"
-      ],
-      [
-        "Dark Valkyrie Diana",
-        "DEFAULT"
-      ],
-      [
-        "Headhunter Rengar",
-        "DEFAULT"
-      ],
-      [
-        "Super Galaxy Fizz",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 461,
-    "skins_shards": [
-      [
-        "Pool Party Lee Sin",
-        "DEFAULT"
-      ],
-      [
-        "Fnatic Corki",
-        "DEFAULT"
-      ],
-      [
-        "Spirit Blossom Irelia",
-        "LEGENDARY"
-      ],
-      [
-        "Immortal Journey Sona",
-        "EPIC"
-      ],
-      [
-        "Cowgirl Miss Fortune",
-        "DEFAULT"
-      ],
-      [
-        "Durand's Legacy Taliyah",
-        "EPIC"
-      ],
-      [
-        "Spirit Blossom Kayle",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 462,
-    "skins_shards": [
-      [
-        "Lollipoppy",
-        "DEFAULT"
-      ],
-      [
-        "HEARTSTEEL K'Sante",
-        "EPIC"
-      ],
-      [
-        "Riot Blitzcrank",
-        "DEFAULT"
-      ],
-      [
-        "Hextech Singed",
-        "DEFAULT"
-      ],
-      [
-        "Dumpling Darlings Seraphine",
-        "EPIC"
-      ],
-      [
-        "Moo Cow Alistar",
-        "DEFAULT"
-      ],
-      [
-        "Dragonblade Talon",
-        "DEFAULT"
-      ],
-      [
-        "Soul Reaver Draven",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 463,
-    "skins_shards": [
-      [
-        "Battle Queen Katarina",
-        "LEGENDARY"
-      ],
-      [
-        "PROJECT: Quinn",
-        "EPIC"
-      ],
-      [
-        "Leprechaun Veigar",
-        "DEFAULT"
-      ],
-      [
-        "Arcane Inventor Jayce",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 469,
-    "skins_shards": [
-      [
-        "Mythmaker Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Pulsefire Caitlyn",
-        "LEGENDARY"
-      ],
-      [
-        "Shan Hai Scrolls Jhin",
-        "EPIC"
-      ],
-      [
-        "Gragas Caskbreaker",
-        "DEFAULT"
-      ],
-      [
-        "Queen of Diamonds Syndra",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 470,
-    "skins_shards": [
-      [
-        "Sentinel Vayne",
-        "LEGENDARY"
-      ],
-      [
-        "Lunar Beast Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Astronaut Maokai",
-        "EPIC"
-      ],
-      [
-        "Curling Veigar",
-        "DEFAULT"
-      ],
-      [
-        "Unbound Thresh",
-        "DEFAULT"
-      ],
-      [
-        "Pool Party Mundo",
-        "DEFAULT"
-      ],
-      [
-        "Withered Rose Elise",
-        "EPIC"
-      ],
-      [
-        "Pentakill III: Lost Chapter Olaf",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 476,
-    "skins_shards": [
-      [
-        "Tyrant Swain",
-        "EPIC"
-      ],
-      [
-        "Infernal Karthus",
-        "EPIC"
-      ],
-      [
-        "Lunar Beast Aphelios",
-        "EPIC"
-      ],
-      [
-        "Solar Eclipse Sivir",
-        "LEGENDARY"
-      ]
-    ]
-  },
-  {
-    "id": 481,
-    "skins_shards": [
-      [
-        "Archduke Nasus",
-        "DEFAULT"
-      ],
-      [
-        "Sweetheart Rakan",
-        "EPIC"
-      ],
-      [
-        "Sentinel Olaf",
-        "EPIC"
-      ],
-      [
-        "Warden Nautilus",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 482,
-    "skins_shards": [
-      [
-        "Baker Pantheon",
-        "DEFAULT"
-      ],
-      [
-        "Worldbreaker Nasus",
-        "DEFAULT"
-      ],
-      [
-        "Heimerstinger",
-        "EPIC"
-      ],
-      [
-        "SSG Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Mercenary Katarina",
-        "DEFAULT"
-      ],
-      [
-        "Warring Kingdoms Xin Zhao",
-        "EPIC"
-      ],
-      [
-        "Astronaut Bard",
-        "EPIC"
-      ],
-      [
-        "Elderwood Hecarim",
-        "EPIC"
-      ]
-    ]
-  },
-  {
     "id": 486,
     "skins_shards": [
       [
@@ -805,43 +86,6 @@
       ],
       [
         "Beast Hunter Sejuani",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 494,
-    "skins_shards": [
-      [
-        "Dragonmancer Rakan",
-        "EPIC"
-      ],
-      [
-        "Unbound Thresh",
-        "DEFAULT"
-      ],
-      [
-        "Infernal Vel'Koz",
-        "EPIC"
-      ],
-      [
-        "Arcanist Zoe",
-        "EPIC"
-      ],
-      [
-        "Defender Leona",
-        "DEFAULT"
-      ],
-      [
-        "Zenith Games Blitzcrank",
-        "EPIC"
-      ],
-      [
-        "Dumpling Darlings Syndra",
-        "EPIC"
-      ],
-      [
-        "Traditional Sejuani",
         "DEFAULT"
       ]
     ]
@@ -880,1598 +124,59 @@
     ]
   },
   {
-    "id": 500,
+    "id": 656,
     "skins_shards": [
       [
-        "Space Groove Lux",
-        "EPIC"
-      ],
-      [
-        "Perseus Pantheon",
+        "Prehistoric Renekton",
         "DEFAULT"
       ],
       [
-        "Haunted Maokai",
-        "DEFAULT"
-      ],
-      [
-        "Vancouver Amumu",
-        "DEFAULT"
-      ],
-      [
-        "Ocean Song Zeri",
+        "Breadsticks Irelia",
         "EPIC"
-      ],
-      [
-        "Worlds 2023 Renekton",
-        "EPIC"
-      ],
-      [
-        "Pool Party Ziggs",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 502,
-    "skins_shards": [
-      [
-        "PROJECT: Sylas",
-        "EPIC"
-      ],
-      [
-        "Nightblade Irelia",
-        "DEFAULT"
-      ],
-      [
-        "Mecha Kingdoms Jax",
-        "LEGENDARY"
-      ],
-      [
-        "Nightbringer Kayn",
-        "EPIC"
-      ],
-      [
-        "Lunar Beast Fiora",
-        "EPIC"
-      ],
-      [
-        "Immortal Journey Kayle",
-        "EPIC"
-      ],
-      [
-        "Soul Fighter Samira",
-        "ULTIMATE"
-      ]
-    ]
-  },
-  {
-    "id": 512,
-    "skins_shards": [
-      [
-        "Time Machine Zilean",
-        "DEFAULT"
-      ],
-      [
-        "Winterblessed Camille",
-        "EPIC"
-      ],
-      [
-        "Grand Reckoning Draven",
-        "EPIC"
-      ],
-      [
-        "La Ilusión Draven",
-        "EPIC"
-      ],
-      [
-        "Headhunter Master Yi",
-        "DEFAULT"
-      ],
-      [
-        "Sweetheart Annie",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 514,
-    "skins_shards": [
-      [
-        "Valiant Sword Riven",
-        "EPIC"
-      ],
-      [
-        "High Noon Urgot",
-        "EPIC"
-      ],
-      [
-        "Eternum Nocturne",
-        "LEGENDARY"
-      ],
-      [
-        "Battle Bunny Riven",
-        "DEFAULT"
-      ],
-      [
-        "Riot Graves",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 515,
-    "skins_shards": [
-      [
-        "Blood Moon Fiddlesticks",
-        "EPIC"
-      ],
-      [
-        "Arclight Brand",
-        "EPIC"
-      ],
-      [
-        "Winter Wonder Orianna",
-        "DEFAULT"
-      ],
-      [
-        "Festival Queen Anivia",
-        "DEFAULT"
-      ],
-      [
-        "Mythmaker Irelia",
-        "LEGENDARY"
-      ],
-      [
-        "Sasquatch Nunu & Willump",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 530,
-    "skins_shards": [
-      [
-        "Pool Party Heimerdinger",
-        "EPIC"
-      ],
-      [
-        "PsyOps Pyke",
-        "EPIC"
-      ],
-      [
-        "Sandstorm Ekko",
-        "DEFAULT"
-      ],
-      [
-        "Snow Moon Kayn",
-        "EPIC"
-      ],
-      [
-        "Heartpiercer Fiora",
-        "EPIC"
-      ],
-      [
-        "Spirit Blossom Kayle",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 535,
-    "skins_shards": [
-      [
-        "SSW Thresh",
-        "DEFAULT"
-      ],
-      [
-        "Porcelain Irelia",
-        "EPIC"
-      ],
-      [
-        "PROJECT: Ekko",
-        "EPIC"
-      ],
-      [
-        "Faerie Court Seraphine",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 545,
-    "skins_shards": [
-      [
-        "HEARTSTEEL K'Sante",
-        "EPIC"
-      ],
-      [
-        "Pharaoh Nasus",
-        "DEFAULT"
-      ],
-      [
-        "Frost Queen Janna",
-        "DEFAULT"
-      ],
-      [
-        "Hextech Janna",
-        "DEFAULT"
-      ],
-      [
-        "Queen of Diamonds Syndra",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 551,
-    "skins_shards": [
-      [
-        "Frost Queen Janna",
-        "DEFAULT"
-      ],
-      [
-        "SKT T1 Azir",
-        "DEFAULT"
-      ],
-      [
-        "Pentakill Mordekaiser",
-        "DEFAULT"
-      ],
-      [
-        "Sultan Tryndamere",
-        "DEFAULT"
-      ],
-      [
-        "SKT T1 Jhin",
-        "EPIC"
-      ],
-      [
-        "Foxfire Ahri",
-        "DEFAULT"
-      ],
-      [
-        "Dark Star Xerath",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 553,
-    "skins_shards": [
-      [
-        "La Ilusión Renata Glasc",
-        "EPIC"
-      ],
-      [
-        "Battle Queen Katarina",
-        "LEGENDARY"
-      ],
-      [
-        "Kitty Cat Katarina",
-        "DEFAULT"
-      ],
-      [
-        "Bilgewater Swain",
-        "DEFAULT"
-      ],
-      [
-        "Inkshadow Nilah",
-        "EPIC"
-      ],
-      [
-        "El Macho Mundo",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 554,
-    "skins_shards": [
-      [
-        "Dragonblade Riven",
-        "EPIC"
-      ],
-      [
-        "Vandal Vladimir",
-        "DEFAULT"
-      ],
-      [
-        "Dragonslayer Vayne",
-        "DEFAULT"
-      ],
-      [
-        "Nightbringer Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Cyber Pop Akshan",
-        "EPIC"
-      ],
-      [
-        "SSW Rengar",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 563,
-    "skins_shards": [
-      [
-        "PsyOps Shen",
-        "EPIC"
-      ],
-      [
-        "Bloodfury Renekton",
-        "DEFAULT"
-      ],
-      [
-        "Faerie Court Katarina",
-        "EPIC"
-      ],
-      [
-        "Noxus Hunter Anivia",
-        "DEFAULT"
-      ],
-      [
-        "Shurima Desert Zilean",
-        "DEFAULT"
-      ],
-      [
-        "Order of the Banana Soraka",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 564,
-    "skins_shards": [
-      [
-        "Pool Party Sett",
-        "EPIC"
-      ],
-      [
-        "Petals of Spring Katarina",
-        "EPIC"
-      ],
-      [
-        "Grand Reckoning Rell",
-        "EPIC"
-      ],
-      [
-        "Dragonslayer Trundle",
-        "EPIC"
-      ],
-      [
-        "Conqueror Karma",
-        "DEFAULT"
-      ],
-      [
-        "Old God Malphite",
-        "EPIC"
-      ],
-      [
-        "Divine Sword Irelia",
-        "EPIC"
-      ],
-      [
-        "Guqin Sona",
-        "DEFAULT"
-      ],
-      [
-        "Exiled Morgana",
-        "DEFAULT"
-      ],
-      [
-        "Star Nemesis Fiddlesticks",
-        "EPIC"
-      ],
-      [
-        "Zombie Nunu & Willump",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 566,
-    "skins_shards": [
-      [
-        "Dreadknight Nasus",
-        "DEFAULT"
-      ],
-      [
-        "Underworld Wukong",
-        "EPIC"
-      ],
-      [
-        "Brolaf",
-        "LEGENDARY"
-      ],
-      [
-        "Forsaken Olaf",
-        "DEFAULT"
-      ],
-      [
-        "Rain Shepherd Tristana",
-        "EPIC"
-      ],
-      [
-        "Guerilla Tristana",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 568,
-    "skins_shards": [
-      [
-        "Brolaf",
-        "LEGENDARY"
-      ],
-      [
-        "Battle Boss Yasuo",
-        "EPIC"
-      ],
-      [
-        "Dragonslayer Diana",
-        "EPIC"
-      ],
-      [
-        "Dark Star Varus",
-        "EPIC"
-      ],
-      [
-        "Cafe Cuties Annie",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 572,
-    "skins_shards": [
-      [
-        "Spirit Blossom Springs Sett",
-        "EPIC"
-      ],
-      [
-        "Sashimi Akali",
-        "DEFAULT"
-      ],
-      [
-        "Pentakill Mordekaiser",
-        "DEFAULT"
-      ],
-      [
-        "Dumpling Darlings Seraphine",
-        "EPIC"
-      ],
-      [
-        "Dumpling Darlings Syndra",
-        "EPIC"
-      ],
-      [
-        "Arcane Survivor Jayce",
-        "LEGENDARY"
-      ],
-      [
-        "Haunted Maokai",
-        "DEFAULT"
-      ],
-      [
-        "Lunar Beast Fiora",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 574,
-    "skins_shards": [
-      [
-        "Old God Mordekaiser",
-        "EPIC"
-      ],
-      [
-        "Masked Shaco",
-        "DEFAULT"
-      ],
-      [
-        "Shockblade Qiyana",
-        "EPIC"
-      ],
-      [
-        "Superfan Gragas",
-        "DEFAULT"
-      ],
-      [
-        "Ocean Song Yone",
-        "EPIC"
-      ],
-      [
-        "Grungy Nunu & Willump",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 575,
-    "skins_shards": [
-      [
-        "Pool Party Renekton",
-        "DEFAULT"
-      ],
-      [
-        "Dragonslayer Xin Zhao",
-        "EPIC"
-      ],
-      [
-        "Elderwood Xayah",
-        "EPIC"
-      ],
-      [
-        "Star Guardian Kai'Sa",
-        "LEGENDARY"
-      ],
-      [
-        "Star Guardian Taliyah",
-        "EPIC"
-      ],
-      [
-        "Star Guardian Zoe",
-        "EPIC"
-      ],
-      [
-        "Spirit Blossom Springs Volibear",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 576,
-    "skins_shards": [
-      [
-        "Earthrune Skarner",
-        "EPIC"
-      ],
-      [
-        "Star Guardian Sona",
-        "EPIC"
-      ],
-      [
-        "Prehistoric Cho'Gath",
-        "DEFAULT"
-      ],
-      [
-        "Shockblade Zed",
-        "DEFAULT"
-      ],
-      [
-        "Star Guardian Senna",
-        "EPIC"
-      ],
-      [
-        "Rocket Girl Tristana",
-        "DEFAULT"
-      ],
-      [
-        "Dark Star Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Star Guardian Miss Fortune",
-        "EPIC"
-      ],
-      [
-        "Worldbreaker Sion",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 578,
-    "skins_shards": [
-      [
-        "Zap'Maw",
-        "EPIC"
-      ],
-      [
-        "Death Blossom Elise",
-        "DEFAULT"
-      ],
-      [
-        "Red Baron Corki",
-        "LEGENDARY"
-      ],
-      [
-        "Sherwood Forest Ashe",
-        "DEFAULT"
-      ],
-      [
-        "PROJECT: Warwick",
-        "EPIC"
-      ],
-      [
-        "Festival Queen Anivia",
-        "DEFAULT"
-      ],
-      [
-        "Tribal Ryze",
-        "DEFAULT"
-      ],
-      [
-        "Arcade Hecarim",
-        "EPIC"
-      ],
-      [
-        "Inkshadow Master Yi",
-        "LEGENDARY"
-      ],
-      [
-        "Runeguard Volibear",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 579,
-    "skins_shards": [
-      [
-        "Riot K-9 Nasus",
-        "DEFAULT"
-      ],
-      [
-        "Guardian of the Sands Rammus",
-        "DEFAULT"
-      ],
-      [
-        "Debonair Vi",
-        "DEFAULT"
       ],
       [
         "Dragon Trainer Tristana",
         "LEGENDARY"
       ],
       [
-        "Cyber Pop Akshan",
+        "Heavenscale Diana",
         "EPIC"
       ],
       [
-        "Pool Party Zac",
+        "Arcane Councilor Mel",
         "EPIC"
       ],
       [
-        "Haunted Zyra",
-        "EPIC"
-      ],
-      [
-        "Northern Storm Volibear",
+        "Warden Nautilus",
         "DEFAULT"
       ]
     ]
   },
   {
-    "id": 580,
+    "id": 749,
     "skins_shards": [
       [
-        "Worldbreaker Maokai",
+        "Faerie Court Lux",
         "EPIC"
       ],
       [
-        "Worlds 2015 Kalista",
+        "La Ilusión Nidalee",
+        "EPIC"
+      ],
+      [
+        "Orbeeanna",
+        "EPIC"
+      ],
+      [
+        "Safari Caitlyn",
         "DEFAULT"
-      ],
-      [
-        "Bewitching Syndra",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 581,
-    "skins_shards": [
-      [
-        "Cosmic Paladins Nunu & Willump",
-        "EPIC"
-      ],
-      [
-        "Blood Moon Kalista",
-        "DEFAULT"
-      ],
-      [
-        "Arcade Sona",
-        "EPIC"
-      ],
-      [
-        "Trick or Treat Ekko",
-        "EPIC"
-      ],
-      [
-        "Pool Party Zac",
-        "EPIC"
-      ],
-      [
-        "Spirit Blossom Zyra",
-        "EPIC"
-      ],
-      [
-        "K/DA Ahri",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 582,
-    "skins_shards": [
-      [
-        "Sentinel Riven",
-        "EPIC"
-      ],
-      [
-        "Undertaker Yorick",
-        "DEFAULT"
-      ],
-      [
-        "Pharaoh Nidalee",
-        "DEFAULT"
-      ],
-      [
-        "Heartseeker Orianna",
-        "EPIC"
-      ],
-      [
-        "Hot Rod Corki",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 583,
-    "skins_shards": [
-      [
-        "Spirit Blossom Yorick",
-        "EPIC"
-      ],
-      [
-        "Scuba Gragas",
-        "DEFAULT"
-      ],
-      [
-        "Grand Reckoning Rell",
-        "EPIC"
-      ],
-      [
-        "Blood Moon Diana",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 584,
-    "skins_shards": [
-      [
-        "Mecha Malphite",
-        "EPIC"
-      ],
-      [
-        "Petricite Cho'Gath",
-        "EPIC"
-      ],
-      [
-        "Divine Soraka",
-        "DEFAULT"
-      ],
-      [
-        "Elderwood Ahri",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 585,
-    "skins_shards": [
-      [
-        "Steel Dragon Thresh",
-        "EPIC"
-      ],
-      [
-        "Poro Rider Sejuani",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 586,
-    "skins_shards": [
-      [
-        "Snow Moon Caitlyn",
-        "EPIC"
-      ],
-      [
-        "Snow Day Bard",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 587,
-    "skins_shards": [
-      [
-        "Black Scourge Singed",
-        "DEFAULT"
-      ],
-      [
-        "Pulsefire Lucian",
-        "EPIC"
-      ],
-      [
-        "Winter Wonder Soraka",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 588,
-    "skins_shards": [
-      [
-        "Masquerade Evelynn",
-        "DEFAULT"
-      ],
-      [
-        "Void Fizz",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 589,
-    "skins_shards": [
-      [
-        "High Noon Gragas",
-        "EPIC"
-      ],
-      [
-        "Safecracker Evelynn",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 590,
-    "skins_shards": [
-      [
-        "Mecha Kingdoms Leona",
-        "EPIC"
-      ],
-      [
-        "Lunar Beast Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Cosplayer Neeko",
-        "EPIC"
-      ],
-      [
-        "Broken Covenant Rakan",
-        "EPIC"
-      ],
-      [
-        "Petals of Spring Camille",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 591,
-    "skins_shards": [
-      [
-        "Conqueror Nautilus",
-        "DEFAULT"
-      ],
-      [
-        "Little Devil Fizz",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 592,
-    "skins_shards": [
-      [
-        "PROJECT: Warwick",
-        "EPIC"
-      ],
-      [
-        "El León Gnar",
-        "DEFAULT"
-      ],
-      [
-        "Inkshadow Kai'Sa",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 593,
-    "skins_shards": [
-      [
-        "Redeemed Star Guardian Rakan",
-        "LEGENDARY"
-      ],
-      [
-        "Heartseeker Yuumi",
-        "EPIC"
-      ],
-      [
-        "Pulsefire Lucian",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 594,
-    "skins_shards": [
-      [
-        "Almost-Prom King Amumu",
-        "DEFAULT"
-      ],
-      [
-        "Winterblessed Lucian",
-        "EPIC"
-      ],
-      [
-        "High Noon Tahm Kench",
-        "EPIC"
-      ],
-      [
-        "Monster Tamer Lulu",
-        "EPIC"
-      ],
-      [
-        "Conqueror Varus",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 595,
-    "skins_shards": [
-      [
-        "Astronaut Corki",
-        "EPIC"
-      ],
-      [
-        "High Noon Akshan",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 596,
-    "skins_shards": [
-      [
-        "Imperial Lux",
-        "DEFAULT"
-      ],
-      [
-        "Frosted Ezreal",
-        "DEFAULT"
-      ],
-      [
-        "Dawnbringer Renekton",
-        "EPIC"
-      ],
-      [
-        "Blood Moon Katarina",
-        "EPIC"
-      ],
-      [
-        "Pool Party Malphite",
-        "EPIC"
-      ],
-      [
-        "Arctic Warfare Caitlyn",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 597,
-    "skins_shards": [
-      [
-        "Winterblessed Hwei",
-        "EPIC"
-      ],
-      [
-        "Commando Jarvan IV",
-        "DEFAULT"
-      ],
-      [
-        "Kitty Cat Katarina",
-        "DEFAULT"
-      ],
-      [
-        "Dawnbringer Janna",
-        "EPIC"
-      ],
-      [
-        "Pool Party Fiora",
-        "EPIC"
-      ],
-      [
-        "Fisherman Fizz",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 598,
-    "skins_shards": [
-      [
-        "Defender Leona",
-        "DEFAULT"
-      ],
-      [
-        "Chemtech Tryndamere",
-        "DEFAULT"
-      ],
-      [
-        "Pentakill III: Lost Chapter Olaf",
-        "EPIC"
-      ],
-      [
-        "Empyrean Nocturne",
-        "EPIC"
-      ],
-      [
-        "Matador Alistar",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 599,
-    "skins_shards": [
-      [
-        "Space Groove Gwen",
-        "EPIC"
-      ],
-      [
-        "High Noon Gragas",
-        "EPIC"
-      ],
-      [
-        "Ravager Nocturne",
-        "DEFAULT"
-      ],
-      [
-        "Broken Covenant Cho'Gath",
-        "EPIC"
-      ],
-      [
-        "Battle Queen Rell",
-        "EPIC"
-      ],
-      [
-        "Twitch Shadowfoot",
-        "EPIC"
-      ],
-      [
-        "Buccaneer Tristana",
-        "DEFAULT"
-      ],
-      [
-        "Panda Teemo",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 600,
-    "skins_shards": [
-      [
-        "Arclight Brand",
-        "EPIC"
-      ],
-      [
-        "Beezcrank",
-        "EPIC"
-      ],
-      [
-        "Fright Night Veigar",
-        "LEGENDARY"
-      ],
-      [
-        "Heavenscale Janna",
-        "EPIC"
-      ],
-      [
-        "SKT T1 Jhin",
-        "EPIC"
-      ],
-      [
-        "SSW Rengar",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 601,
-    "skins_shards": [
-      [
-        "Heavenscale Ezreal",
-        "EPIC"
-      ],
-      [
-        "Mythic Cassiopeia",
-        "DEFAULT"
-      ],
-      [
-        "Mecha Malphite",
-        "EPIC"
-      ],
-      [
-        "Space Groove Taric",
-        "EPIC"
-      ],
-      [
-        "Battle Academia Katarina",
-        "EPIC"
-      ],
-      [
-        "Cyber Pop Zoe",
-        "EPIC"
-      ],
-      [
-        "Ruined Draven",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 602,
-    "skins_shards": [
-      [
-        "True Damage Akali",
-        "EPIC"
-      ],
-      [
-        "Battlecast Urgot",
-        "EPIC"
-      ],
-      [
-        "Street Demons Neeko",
-        "EPIC"
-      ],
-      [
-        "Odyssey Sivir",
-        "EPIC"
-      ],
-      [
-        "Snow Day Ziggs",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 603,
-    "skins_shards": [
-      [
-        "Infernal Akali",
-        "DEFAULT"
-      ],
-      [
-        "Dark Star Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Infernal Galio",
-        "EPIC"
-      ],
-      [
-        "HEARTSTEEL Ezreal",
-        "EPIC"
-      ],
-      [
-        "Infernal Vel'Koz",
-        "EPIC"
-      ],
-      [
-        "Immortal Journey Kayle",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 604,
-    "skins_shards": [
-      [
-        "High Noon Gragas",
-        "EPIC"
-      ],
-      [
-        "Riot K-9 Nasus",
-        "DEFAULT"
-      ],
-      [
-        "iG LeBlanc",
-        "EPIC"
-      ],
-      [
-        "Chosen of the Wolf Kindred",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 605,
-    "skins_shards": [
-      [
-        "Order of the Lotus Irelia",
-        "DEFAULT"
-      ],
-      [
-        "Silent Night Sona",
-        "DEFAULT"
-      ],
-      [
-        "PROJECT: Ekko",
-        "EPIC"
-      ],
-      [
-        "Grill Master Braum",
-        "EPIC"
-      ],
-      [
-        "Papercraft Nunu & Willump",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 606,
-    "skins_shards": [
-      [
-        "DRX Caitlyn",
-        "EPIC"
-      ],
-      [
-        "PROJECT: Vi",
-        "EPIC"
-      ],
-      [
-        "PsyOps Ezreal",
-        "EPIC"
-      ],
-      [
-        "Odyssey Karma",
-        "EPIC"
-      ],
-      [
-        "Mecha Rengar",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 607,
-    "skins_shards": [
-      [
-        "Old God Nocturne",
-        "EPIC"
-      ],
-      [
-        "Spirit Fire Brand",
-        "EPIC"
-      ],
-      [
-        "Wild Card Shaco",
-        "DEFAULT"
-      ],
-      [
-        "Spirit Blossom Soraka",
-        "EPIC"
-      ],
-      [
-        "Odyssey Ziggs",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 608,
-    "skins_shards": [
-      [
-        "Primal Ambush Riven",
-        "EPIC"
-      ],
-      [
-        "Safecracker Evelynn",
-        "DEFAULT"
-      ],
-      [
-        "Ravager Nocturne",
-        "DEFAULT"
-      ],
-      [
-        "Faerie Court Katarina",
-        "EPIC"
-      ],
-      [
-        "Dawnbringer Morgana",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 609,
-    "skins_shards": [
-      [
-        "High Noon Talon",
-        "EPIC"
-      ],
-      [
-        "Ironside Malphite",
-        "DEFAULT"
-      ],
-      [
-        "Winterblessed Sylas",
-        "EPIC"
-      ],
-      [
-        "Imperial Xin Zhao",
-        "DEFAULT"
-      ],
-      [
-        "Visions of the Fallen Tryndamere",
-        "EPIC"
-      ],
-      [
-        "Freljord Ashe",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 610,
-    "skins_shards": [
-      [
-        "Bewitching Nidalee",
-        "DEFAULT"
-      ],
-      [
-        "Mythmaker Irelia",
-        "LEGENDARY"
-      ],
-      [
-        "Omega Squad Teemo",
-        "LEGENDARY"
-      ],
-      [
-        "Odyssey Karma",
-        "EPIC"
-      ],
-      [
-        "Rageborn Mundo",
-        "DEFAULT"
-      ],
-      [
-        "Queen of Diamonds Syndra",
-        "DEFAULT"
-      ],
-      [
-        "Academy Ahri",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 611,
-    "skins_shards": [
-      [
-        "Snow Bunny Nidalee",
-        "DEFAULT"
-      ],
-      [
-        "Pool Party Jarvan IV",
-        "EPIC"
-      ],
-      [
-        "Battle Cat Jinx",
-        "EPIC"
-      ],
-      [
-        "Chosen Master Yi",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 612,
-    "skins_shards": [
-      [
-        "Emerald Taric",
-        "DEFAULT"
-      ],
-      [
-        "Gangplank the Betrayer",
-        "EPIC"
-      ],
-      [
-        "Wicked Lulu",
-        "DEFAULT"
-      ]
-    ]
-  },
-  {
-    "id": 613,
-    "skins_shards": [
-      [
-        "Gragas, Esq.",
-        "DEFAULT"
-      ],
-      [
-        "Warring Kingdoms Nidalee",
-        "DEFAULT"
-      ],
-      [
-        "Battle Queen Rell",
-        "EPIC"
-      ],
-      [
-        "Cosmic Destiny Nami",
-        "EPIC"
-      ],
-      [
-        "DRX Aatrox",
-        "EPIC"
-      ],
-      [
-        "Spirit Guard Udyr",
-        "ULTIMATE"
-      ]
-    ]
-  },
-  {
-    "id": 614,
-    "skins_shards": [
-      [
-        "Renegade Talon",
-        "DEFAULT"
-      ],
-      [
-        "Broken Covenant Cho'Gath",
-        "EPIC"
-      ],
-      [
-        "Zombie Slayer Jinx",
-        "EPIC"
       ],
       [
         "Leprechaun Veigar",
         "DEFAULT"
       ],
       [
-        "True Damage Yasuo",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 615,
-    "skins_shards": [
-      [
-        "Winged Hussar Xin Zhao",
-        "DEFAULT"
-      ],
-      [
-        "Debonair Vi",
-        "DEFAULT"
-      ],
-      [
-        "Blood Moon Ryze",
-        "EPIC"
-      ],
-      [
-        "Arcana Ryze",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 616,
-    "skins_shards": [
-      [
-        "Eternal Aspect Leona",
-        "LEGENDARY"
-      ],
-      [
-        "Red Baron Corki",
-        "LEGENDARY"
-      ],
-      [
-        "Red Card Twisted Fate",
-        "DEFAULT"
-      ],
-      [
-        "Sugar Rush Ziggs",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 617,
-    "skins_shards": [
-      [
-        "Fright Night Pyke",
-        "EPIC"
-      ],
-      [
-        "Resistance Caitlyn",
-        "DEFAULT"
-      ],
-      [
-        "Nightbringer Tryndamere",
-        "EPIC"
-      ],
-      [
-        "Warring Kingdoms Tryndamere",
-        "DEFAULT"
-      ],
-      [
-        "Immortal Journey Zeri",
-        "EPIC"
-      ]
-    ]
-  },
-  {
-    "id": 618,
-    "skins_shards": [
-      [
-        "Arcana Rakan",
-        "EPIC"
-      ],
-      [
-        "DWG Leona",
-        "EPIC"
-      ],
-      [
-        "SSG Rakan",
-        "EPIC"
-      ],
-      [
-        "Blood Moon Kalista",
-        "DEFAULT"
-      ],
-      [
-        "Astronaut Ivern",
-        "EPIC"
-      ],
-      [
-        "Winterblessed Zilean",
-        "EPIC"
-      ],
-      [
-        "Demonblade Tryndamere",
-        "LEGENDARY"
-      ]
-    ]
-  },
-  {
-    "id": 619,
-    "skins_shards": [
-      [
-        "Final Boss Veigar",
-        "LEGENDARY"
-      ],
-      [
-        "Immortal Journey Zed",
-        "EPIC"
-      ],
-      [
-        "Super Galaxy Annie",
-        "EPIC"
-      ],
-      [
-        "Scorched Earth Xerath",
+        "Soul Fighter Jhin",
         "EPIC"
       ],
       [
@@ -2481,68 +186,2445 @@
     ]
   },
   {
-    "id": 620,
+    "id": 752,
     "skins_shards": [
       [
-        "HEARTSTEEL Aphelios",
-        "EPIC"
-      ],
-      [
-        "Bewitching Neeko",
-        "EPIC"
-      ],
-      [
-        "King Tryndamere",
+        "Vandal Gragas",
         "DEFAULT"
       ],
       [
-        "Wildfire Zyra",
-        "DEFAULT"
+        "PROJECT: Katarina",
+        "EPIC"
       ],
       [
-        "Inkshadow Volibear",
+        "High Noon Talon",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Senna",
         "EPIC"
       ]
     ]
   },
   {
-    "id": 621,
+    "id": 802,
     "skins_shards": [
       [
-        "Harbinger Kassadin",
+        "Heavenscale Ezreal",
+        "EPIC"
+      ],
+      [
+        "Dragon Master Swain",
+        "EPIC"
+      ],
+      [
+        "Elderwood Xayah",
+        "EPIC"
+      ],
+      [
+        "T1 Yone",
+        "EPIC"
+      ],
+      [
+        "iG Rakan",
+        "EPIC"
+      ],
+      [
+        "Worldbreaker Nautilus",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 869,
+    "skins_shards": [
+      [
+        "Valkyrie Leona",
         "DEFAULT"
       ],
       [
-        "Toy Terror Cho'Gath",
+        "Blood Moon Zed",
         "EPIC"
+      ],
+      [
+        "Galaxy Slayer Zed",
+        "LEGENDARY"
+      ],
+      [
+        "Bloodstone Lissandra",
+        "DEFAULT"
+      ],
+      [
+        "High Command Katarina",
+        "DEFAULT"
+      ],
+      [
+        "Cosmic Enchantress Lulu",
+        "EPIC"
+      ],
+      [
+        "Riot Kayle",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 880,
+    "skins_shards": [
+      [
+        "Blood Moon Talon",
+        "EPIC"
+      ],
+      [
+        "Infernal Mordekaiser",
+        "DEFAULT"
+      ],
+      [
+        "Striker Lucian",
+        "DEFAULT"
+      ],
+      [
+        "Recon Teemo",
+        "DEFAULT"
+      ],
+      [
+        "Astronaut Gnar",
+        "EPIC"
+      ],
+      [
+        "Pulsefire Ezreal",
+        "ULTIMATE"
+      ]
+    ]
+  },
+  {
+    "id": 910,
+    "skins_shards": [
+      [
+        "Vandal Gragas",
+        "DEFAULT"
+      ],
+      [
+        "Ocean Song Yone",
+        "EPIC"
+      ],
+      [
+        "Arcane Commander Caitlyn",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Jinx",
+        "LEGENDARY"
+      ],
+      [
+        "Imperial Xin Zhao",
+        "DEFAULT"
+      ],
+      [
+        "Soul Fighter Jhin",
+        "EPIC"
+      ],
+      [
+        "Blade Queen Lissandra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 923,
+    "skins_shards": [
+      [
+        "Talon Blackwood",
+        "EPIC"
+      ],
+      [
+        "Infernal Akali",
+        "DEFAULT"
+      ],
+      [
+        "Dragonmancer Vayne",
+        "EPIC"
+      ],
+      [
+        "Baron Von Veigar",
+        "DEFAULT"
+      ],
+      [
+        "Infernal Vel'Koz",
+        "EPIC"
+      ],
+      [
+        "El León Gnar",
+        "DEFAULT"
+      ],
+      [
+        "Arcana Ahri",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 937,
+    "skins_shards": [
+      [
+        "Defender Leona",
+        "DEFAULT"
+      ],
+      [
+        "Shan Hai Scrolls Lillia",
+        "EPIC"
+      ],
+      [
+        "Brick Toy Corki",
+        "EPIC"
+      ],
+      [
+        "Pirate Ryze",
+        "DEFAULT"
+      ],
+      [
+        "Fright Night Veigar",
+        "LEGENDARY"
+      ],
+      [
+        "Arcade Ahri",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 965,
+    "skins_shards": [
+      [
+        "Infernal Shen",
+        "EPIC"
+      ],
+      [
+        "Elderwood LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Blood Moon Katarina",
+        "EPIC"
+      ],
+      [
+        "Coven Nami",
+        "LEGENDARY"
+      ],
+      [
+        "Eternum Rek'Sai",
+        "EPIC"
+      ],
+      [
+        "Dark Crystal Ryze",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1004,
+    "skins_shards": [
+      [
+        "Striker Ezreal",
+        "DEFAULT"
+      ],
+      [
+        "Infiltrator Irelia",
+        "DEFAULT"
+      ],
+      [
+        "Warring Kingdoms Vi",
+        "EPIC"
+      ],
+      [
+        "Lunar Wraith Morgana",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1018,
+    "skins_shards": [
+      [
+        "Black Belt Udyr",
+        "DEFAULT"
+      ],
+      [
+        "Jade Dragon Wukong",
+        "DEFAULT"
+      ],
+      [
+        "Warden Gragas",
+        "EPIC"
+      ],
+      [
+        "Heartseeker Yuumi",
+        "EPIC"
+      ],
+      [
+        "Shockblade Qiyana",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1041,
+    "skins_shards": [
+      [
+        "Eternum Nocturne",
+        "LEGENDARY"
+      ],
+      [
+        "SSG Rakan",
+        "EPIC"
+      ],
+      [
+        "Muse Sona",
+        "DEFAULT"
+      ],
+      [
+        "Pharaoh Amumu",
+        "DEFAULT"
+      ],
+      [
+        "Infernal Vel'Koz",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1048,
+    "skins_shards": [
+      [
+        "Infernal Akali",
+        "DEFAULT"
+      ],
+      [
+        "Battlecast Alpha Skarner",
+        "LEGENDARY"
+      ],
+      [
+        "Frozen Terror Nocturne",
+        "DEFAULT"
+      ],
+      [
+        "Obsidian Malphite",
+        "DEFAULT"
+      ],
+      [
+        "Inkshadow Yasuo",
+        "EPIC"
+      ],
+      [
+        "Popstar Ahri",
+        "DEFAULT"
+      ],
+      [
+        "Super Galaxy Annie",
+        "EPIC"
+      ],
+      [
+        "Viridian Kayle",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1072,
+    "skins_shards": [
+      [
+        "Battle Academia Lux",
+        "EPIC"
+      ],
+      [
+        "Nightbringer Nasus",
+        "EPIC"
+      ],
+      [
+        "iG LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Dragon Guardian Galio",
+        "EPIC"
+      ],
+      [
+        "Elderwood Hecarim",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1087,
+    "skins_shards": [
+      [
+        "Battle Boss Malzahar",
+        "EPIC"
+      ],
+      [
+        "Program LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Monster Tamer Veigar",
+        "EPIC"
+      ],
+      [
+        "Dawnbringer Kalista",
+        "EPIC"
+      ],
+      [
+        "Omega Squad Twitch",
+        "EPIC"
+      ],
+      [
+        "EDG Zoe",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1093,
+    "skins_shards": [
+      [
+        "Cosmic Devourer Vladimir",
+        "EPIC"
+      ],
+      [
+        "Definitely Not Udyr",
+        "DEFAULT"
+      ],
+      [
+        "Pajama Guardian Lux",
+        "EPIC"
+      ],
+      [
+        "Deep Sea Nami",
+        "EPIC"
+      ],
+      [
+        "Dragonblade Talon",
+        "DEFAULT"
+      ],
+      [
+        "Waterloo Miss Fortune",
+        "DEFAULT"
+      ],
+      [
+        "Zombie Ryze",
+        "DEFAULT"
+      ],
+      [
+        "Marauder Alistar",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1109,
+    "skins_shards": [
+      [
+        "Monster Tamer Veigar",
+        "EPIC"
+      ],
+      [
+        "Candy King Ivern",
+        "EPIC"
+      ],
+      [
+        "Urfrider Corki",
+        "DEFAULT"
+      ],
+      [
+        "El Macho Mundo",
+        "EPIC"
+      ],
+      [
+        "Broken Covenant Cho'Gath",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1110,
+    "skins_shards": [
+      [
+        "Sailor Gangplank",
+        "DEFAULT"
+      ],
+      [
+        "Freljord Ashe",
+        "DEFAULT"
+      ],
+      [
+        "Primordian Bel'Veth",
+        "EPIC"
+      ],
+      [
+        "Bandit Sivir",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1111,
+    "skins_shards": [
+      [
+        "Lunar Eclipse Leona",
+        "LEGENDARY"
+      ],
+      [
+        "Sinful Succulence Morgana",
+        "DEFAULT"
+      ],
+      [
+        "Black Belt Udyr",
+        "DEFAULT"
+      ],
+      [
+        "Shan Hai Scrolls Nautilus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1112,
+    "skins_shards": [
+      [
+        "Re-Gifted Amumu",
+        "DEFAULT"
+      ],
+      [
+        "Duality Dragon Volibear",
+        "EPIC"
+      ],
+      [
+        "Spirit Blossom Ahri",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1113,
+    "skins_shards": [
+      [
+        "Faerie Court Milio",
+        "EPIC"
+      ],
+      [
+        "HEARTSTEEL Ezreal",
+        "EPIC"
+      ],
+      [
+        "Cafe Cuties Bard",
+        "EPIC"
+      ],
+      [
+        "Guardian of the Sands Janna",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1114,
+    "skins_shards": [
+      [
+        "K/DA Akali",
+        "EPIC"
+      ],
+      [
+        "Muse Sona",
+        "DEFAULT"
+      ],
+      [
+        "Mecha Kingdoms Leona",
+        "EPIC"
+      ],
+      [
+        "Space Groove Samira",
+        "EPIC"
+      ],
+      [
+        "Fright Night Nautilus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1115,
+    "skins_shards": [
+      [
+        "Empyrean Pyke",
+        "LEGENDARY"
+      ],
+      [
+        "Broken Covenant Cho'Gath",
+        "EPIC"
+      ],
+      [
+        "Pulsefire Ekko",
+        "EPIC"
+      ],
+      [
+        "High Noon Lucian",
+        "LEGENDARY"
+      ],
+      [
+        "Space Groove Nunu & Willump",
+        "EPIC"
+      ],
+      [
+        "Cyber Pop Akshan",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1116,
+    "skins_shards": [
+      [
+        "Dark Star Shaco",
+        "EPIC"
+      ],
+      [
+        "Solar Eclipse Sivir",
+        "LEGENDARY"
+      ],
+      [
+        "Porcelain Protector Aurelion Sol",
+        "LEGENDARY"
+      ],
+      [
+        "Riot Graves",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1117,
+    "skins_shards": [
+      [
+        "HEARTSTEEL Live My Life K'Sante",
+        "EPIC"
+      ],
+      [
+        "Dragon Knight Mordekaiser",
+        "DEFAULT"
+      ],
+      [
+        "Outback Renekton",
+        "DEFAULT"
+      ],
+      [
+        "Junkyard Trundle",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1118,
+    "skins_shards": [
+      [
+        "PROJECT: Akali",
+        "EPIC"
+      ],
+      [
+        "Firecracker Poppy",
+        "EPIC"
+      ],
+      [
+        "Battle Academia Briar",
+        "EPIC"
+      ],
+      [
+        "Musketeer Twisted Fate",
+        "DEFAULT"
+      ],
+      [
+        "Pool Party Ziggs",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1119,
+    "skins_shards": [
+      [
+        "Lancer Stratus Wukong",
+        "EPIC"
+      ],
+      [
+        "Count Kassadin",
+        "EPIC"
+      ],
+      [
+        "Withered Rose Zeri",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Elise",
+        "DEFAULT"
+      ],
+      [
+        "SSG Taliyah",
+        "EPIC"
+      ],
+      [
+        "Elementalist Lux",
+        "ULTIMATE"
+      ]
+    ]
+  },
+  {
+    "id": 1120,
+    "skins_shards": [
+      [
+        "Blood Moon Talon",
+        "EPIC"
+      ],
+      [
+        "Workshop Shaco",
+        "DEFAULT"
+      ],
+      [
+        "Shan Hai Scrolls Nautilus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1121,
+    "skins_shards": [
+      [
+        "Battle Academia Leona",
+        "EPIC"
+      ],
+      [
+        "Warring Kingdoms Vi",
+        "EPIC"
+      ],
+      [
+        "Blood Moon Sivir",
+        "EPIC"
+      ],
+      [
+        "Heavenscale Kai'Sa",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1122,
+    "skins_shards": [
+      [
+        "Nightbringer Lillia",
+        "EPIC"
+      ],
+      [
+        "Sentinel Vayne",
+        "LEGENDARY"
+      ],
+      [
+        "Astronaut Maokai",
+        "EPIC"
+      ],
+      [
+        "Debonair Galio",
+        "DEFAULT"
+      ],
+      [
+        "Lunar Guardian Warwick",
+        "EPIC"
+      ],
+      [
+        "Spaghetti alla Vel'Koz",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1123,
+    "skins_shards": [
+      [
+        "Striker Ezreal",
+        "DEFAULT"
+      ],
+      [
+        "Witch's Brew Blitzcrank",
+        "EPIC"
+      ],
+      [
+        "Queen of Diamonds Syndra",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1124,
+    "skins_shards": [
+      [
+        "Forecast Janna",
+        "LEGENDARY"
+      ],
+      [
+        "Dragonslayer Twitch",
+        "EPIC"
+      ],
+      [
+        "Amethyst Ashe",
+        "DEFAULT"
+      ],
+      [
+        "Soul Fighter Jhin",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1125,
+    "skins_shards": [
+      [
+        "Spirit Blossom Ivern",
+        "EPIC"
+      ],
+      [
+        "Gangplank the Betrayer",
+        "EPIC"
+      ],
+      [
+        "Battle Bunny Miss Fortune",
+        "LEGENDARY"
+      ],
+      [
+        "Full Machine Viktor",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1126,
+    "skins_shards": [
+      [
+        "Surprise Party Fiddlesticks",
+        "LEGENDARY"
+      ],
+      [
+        "Battle Bunny Aurora",
+        "EPIC"
+      ],
+      [
+        "High Noon Mordekaiser",
+        "EPIC"
+      ],
+      [
+        "Broken Covenant Xayah",
+        "EPIC"
+      ],
+      [
+        "T1 Gnar",
+        "EPIC"
+      ],
+      [
+        "Pool Party Lulu",
+        "EPIC"
+      ],
+      [
+        "Elderwood LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Pool Party Fiora",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1127,
+    "skins_shards": [
+      [
+        "Sacred Sword Janna",
+        "EPIC"
+      ],
+      [
+        "Divine Sword Irelia",
+        "EPIC"
+      ],
+      [
+        "DRX Ashe",
+        "EPIC"
+      ],
+      [
+        "Coven Ashe",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1128,
+    "skins_shards": [
+      [
+        "Snow Day Bard",
+        "EPIC"
+      ],
+      [
+        "Corporate Mundo",
+        "LEGENDARY"
+      ],
+      [
+        "Northern Storm Volibear",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1129,
+    "skins_shards": [
+      [
+        "Kitty Cat Katarina",
+        "DEFAULT"
+      ],
+      [
+        "Worlds 2022 Azir",
+        "EPIC"
+      ],
+      [
+        "Bandit Sivir",
+        "DEFAULT"
+      ],
+      [
+        "Spirit Blossom Kayle",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1130,
+    "skins_shards": [
+      [
+        "Ravenborn LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Lunar Guardian Malphite",
+        "EPIC"
+      ],
+      [
+        "Battle Bat Xayah",
+        "EPIC"
+      ],
+      [
+        "Primordian Aatrox",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1131,
+    "skins_shards": [
+      [
+        "Jack of Hearts Twisted Fate",
+        "DEFAULT"
+      ],
+      [
+        "Temple Jax",
+        "DEFAULT"
+      ],
+      [
+        "Lunar Guardian Kha'Zix",
+        "EPIC"
+      ],
+      [
+        "Conqueror Varus",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1132,
+    "skins_shards": [
+      [
+        "Empyrean Vex",
+        "EPIC"
+      ],
+      [
+        "Asylum Shaco",
+        "DEFAULT"
+      ],
+      [
+        "Workshop Nunu & Willump",
+        "DEFAULT"
+      ],
+      [
+        "Cosmic Blade Master Yi",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1133,
+    "skins_shards": [
+      [
+        "Primal Ambush Vi",
+        "EPIC"
+      ],
+      [
+        "Recon Teemo",
+        "DEFAULT"
+      ],
+      [
+        "Star Guardian Syndra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1134,
+    "skins_shards": [
+      [
+        "Dragonmancer Vayne",
+        "EPIC"
+      ],
+      [
+        "Vindicator Vayne",
+        "DEFAULT"
+      ],
+      [
+        "Ironside Malphite",
+        "DEFAULT"
+      ],
+      [
+        "Marauder Kled",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1135,
+    "skins_shards": [
+      [
+        "Corrupted Petricite Maokai",
+        "EPIC"
+      ],
+      [
+        "Dark Star Karma",
+        "EPIC"
+      ],
+      [
+        "Immortal Journey Sona",
+        "EPIC"
+      ],
+      [
+        "PsyOps Samira",
+        "EPIC"
+      ],
+      [
+        "Snow Moon Kayn",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1136,
+    "skins_shards": [
+      [
+        "DWG Nidalee",
+        "EPIC"
+      ],
+      [
+        "Deep Terror Thresh",
+        "DEFAULT"
+      ],
+      [
+        "FPX Vayne",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Zyra",
+        "DEFAULT"
+      ],
+      [
+        "Infernal Varus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1137,
+    "skins_shards": [
+      [
+        "PROJECT: Pyke",
+        "LEGENDARY"
+      ],
+      [
+        "EDG Aphelios",
+        "EPIC"
+      ],
+      [
+        "High Noon Evelynn",
+        "EPIC"
+      ],
+      [
+        "Blood Moon Zilean",
+        "DEFAULT"
+      ],
+      [
+        "Woad Scout Quinn",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1138,
+    "skins_shards": [
+      [
+        "Blood Lord Vladimir",
+        "LEGENDARY"
+      ],
+      [
+        "Mecha Kingdoms Leona",
+        "EPIC"
+      ],
+      [
+        "Faerie Queen Karma",
+        "LEGENDARY"
+      ],
+      [
+        "Strike Paladin Lucian",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1139,
+    "skins_shards": [
+      [
+        "Solar Eclipse Leona",
+        "LEGENDARY"
+      ],
+      [
+        "Witch's Brew Blitzcrank",
+        "EPIC"
+      ],
+      [
+        "Cosmic Flight Anivia",
+        "EPIC"
+      ],
+      [
+        "Soul Fighter Evelynn",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1140,
+    "skins_shards": [
+      [
+        "Sentinel Vayne",
+        "LEGENDARY"
+      ],
+      [
+        "Lunar Beast Aphelios",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1141,
+    "skins_shards": [
+      [
+        "King of Clubs Mordekaiser",
+        "DEFAULT"
+      ],
+      [
+        "Dark Star Orianna",
+        "EPIC"
+      ],
+      [
+        "King Beegar",
+        "EPIC"
+      ],
+      [
+        "Baron Von Veigar",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1142,
+    "skins_shards": [
+      [
+        "Sewn Chaos Orianna",
+        "DEFAULT"
+      ],
+      [
+        "Durian Defender Rammus",
+        "EPIC"
+      ],
+      [
+        "Petals of Spring Yasuo",
+        "EPIC"
+      ],
+      [
+        "Porcelain Graves",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1143,
+    "skins_shards": [
+      [
+        "Soul Fighter Lux",
+        "EPIC"
+      ],
+      [
+        "Dark Cosmic Lux",
+        "LEGENDARY"
+      ],
+      [
+        "Arcane Last Stand Ekko",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Zyra",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1144,
+    "skins_shards": [
+      [
+        "Reindeer Kog'Maw",
+        "DEFAULT"
+      ],
+      [
+        "Dark Star Jarvan IV",
+        "EPIC"
+      ],
+      [
+        "Kibble-Head Kled",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1145,
+    "skins_shards": [
+      [
+        "Nightbringer Lillia",
+        "EPIC"
+      ],
+      [
+        "Piltover Customs Heimerdinger",
+        "DEFAULT"
+      ],
+      [
+        "Worlds 2023 Renekton",
+        "EPIC"
+      ],
+      [
+        "Cosmic Flight Anivia",
+        "EPIC"
+      ],
+      [
+        "Dragonslayer Twitch",
+        "EPIC"
+      ],
+      [
+        "Crime City Twitch",
+        "DEFAULT"
+      ],
+      [
+        "Machine Herald Viktor",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1146,
+    "skins_shards": [
+      [
+        "Guardian of the Sands Kha'Zix",
+        "DEFAULT"
+      ],
+      [
+        "Pool Party Draven",
+        "DEFAULT"
+      ],
+      [
+        "Striker Lucian",
+        "DEFAULT"
+      ],
+      [
+        "Machine Herald Viktor",
+        "EPIC"
+      ],
+      [
+        "Shamrock Malphite",
+        "DEFAULT"
+      ],
+      [
+        "Heavenscale Master Yi",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1147,
+    "skins_shards": [
+      [
+        "Blacksmith Poppy",
+        "DEFAULT"
+      ],
+      [
+        "Acolyte Lee Sin",
+        "DEFAULT"
+      ],
+      [
+        "Cryocore Brand",
+        "DEFAULT"
+      ],
+      [
+        "Crystal Rose Swain",
+        "EPIC"
+      ],
+      [
+        "Old Saint Zilean",
+        "DEFAULT"
+      ],
+      [
+        "Big Bad Warwick",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1148,
+    "skins_shards": [
+      [
+        "Withered Rose Elise",
+        "EPIC"
+      ],
+      [
+        "Faerie Queen Karma",
+        "LEGENDARY"
+      ],
+      [
+        "Corgi Corki",
+        "EPIC"
+      ],
+      [
+        "Karthus Lightsbane",
+        "DEFAULT"
+      ],
+      [
+        "Kibble-Head Kled",
+        "EPIC"
+      ],
+      [
+        "Frostfire Annie",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1149,
+    "skins_shards": [
+      [
+        "Infernal Karma",
+        "EPIC"
+      ],
+      [
+        "Academy Darius",
+        "DEFAULT"
+      ],
+      [
+        "Mecha Rengar",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1150,
+    "skins_shards": [
+      [
+        "Warring Kingdoms Nidalee",
+        "DEFAULT"
+      ],
+      [
+        "Playmaker Lee Sin",
+        "DEFAULT"
+      ],
+      [
+        "Crime City Nightmare Twisted Fate",
+        "EPIC"
+      ],
+      [
+        "Street Demons Rengar",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1151,
+    "skins_shards": [
+      [
+        "Dark Star Mordekaiser",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Rakan",
+        "LEGENDARY"
+      ],
+      [
+        "Cyber Halo Janna",
+        "EPIC"
+      ],
+      [
+        "Nightbringer Soraka",
+        "LEGENDARY"
+      ],
+      [
+        "Mythmaker Zyra",
+        "EPIC"
+      ],
+      [
+        "Scorched Earth Xerath",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1152,
+    "skins_shards": [
+      [
+        "Zombie Brand",
+        "LEGENDARY"
+      ],
+      [
+        "Musketeer Twisted Fate",
+        "DEFAULT"
+      ],
+      [
+        "Blood Moon Zyra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1153,
+    "skins_shards": [
+      [
+        "Empyrean Malzahar",
+        "EPIC"
+      ],
+      [
+        "Beezahar",
+        "EPIC"
+      ],
+      [
+        "Galactic Nasus",
+        "DEFAULT"
+      ],
+      [
+        "Officer Caitlyn",
+        "DEFAULT"
+      ],
+      [
+        "Star Guardian Senna",
+        "EPIC"
+      ],
+      [
+        "Cottontail Fizz",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1154,
+    "skins_shards": [
+      [
+        "Firecracker Ashe",
+        "EPIC"
+      ],
+      [
+        "Debonair LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Heartache Amumu",
+        "EPIC"
+      ],
+      [
+        "T1 Jayce",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1155,
+    "skins_shards": [
+      [
+        "Soul Fighter Naafiri",
+        "EPIC"
+      ],
+      [
+        "Lollipoppy",
+        "DEFAULT"
+      ],
+      [
+        "Safari Caitlyn",
+        "DEFAULT"
+      ],
+      [
+        "Trick or Treat Ekko",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1156,
+    "skins_shards": [
+      [
+        "Spirit Blossom Lillia",
+        "EPIC"
+      ],
+      [
+        "Demon Vi",
+        "EPIC"
+      ],
+      [
+        "Broken Covenant Miss Fortune",
+        "EPIC"
+      ],
+      [
+        "Super Galaxy Elise",
+        "EPIC"
+      ],
+      [
+        "Dragonmancer Fiora",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1157,
+    "skins_shards": [
+      [
+        "Reindeer Smolder",
+        "EPIC"
+      ],
+      [
+        "Vandal Twitch",
+        "DEFAULT"
+      ],
+      [
+        "Blade Mistress Morgana",
+        "DEFAULT"
+      ],
+      [
+        "Traditional Trundle",
+        "DEFAULT"
+      ],
+      [
+        "Atlantean Fizz",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1158,
+    "skins_shards": [
+      [
+        "Debonair Brand",
+        "EPIC"
+      ],
+      [
+        "Lunar Eclipse Aatrox",
+        "EPIC"
+      ],
+      [
+        "Ryze Whitebeard",
+        "DEFAULT"
+      ],
+      [
+        "Mad Scientist Singed",
+        "DEFAULT"
+      ],
+      [
+        "Prototype Viktor",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1159,
+    "skins_shards": [
+      [
+        "Pirate Ryze",
+        "DEFAULT"
+      ],
+      [
+        "Atlantean Fizz",
+        "DEFAULT"
+      ],
+      [
+        "Snow Day Graves",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1160,
+    "skins_shards": [
+      [
+        "Sonoran Kog'Maw",
+        "DEFAULT"
+      ],
+      [
+        "Faerie Court Ezreal",
+        "EPIC"
+      ],
+      [
+        "Old God Nocturne",
+        "EPIC"
+      ],
+      [
+        "Ice Toboggan Corki",
+        "LEGENDARY"
+      ],
+      [
+        "Cheddar Chief Twitch",
+        "EPIC"
+      ],
+      [
+        "High Noon Ashe",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1161,
+    "skins_shards": [
+      [
+        "Pulsefire Riven",
+        "EPIC"
+      ],
+      [
+        "La Ilusión Renata Glasc",
+        "EPIC"
+      ],
+      [
+        "Astronaut Poppy",
+        "EPIC"
+      ],
+      [
+        "High Command Katarina",
+        "DEFAULT"
+      ],
+      [
+        "FPX Gangplank",
+        "EPIC"
+      ],
+      [
+        "Winterblessed Shaco",
+        "EPIC"
+      ],
+      [
+        "Broken Covenant Jhin",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1162,
+    "skins_shards": [
+      [
+        "Sentinel Vayne",
+        "LEGENDARY"
+      ],
+      [
+        "Shockblade Kassadin",
+        "EPIC"
+      ],
+      [
+        "Beekeeper Singed",
+        "EPIC"
+      ],
+      [
+        "Sir Kled",
+        "DEFAULT"
+      ],
+      [
+        "Cowgirl Miss Fortune",
+        "DEFAULT"
+      ],
+      [
+        "SKT T1 Jhin",
+        "EPIC"
+      ],
+      [
+        "Dark Cosmic Lissandra",
+        "EPIC"
+      ],
+      [
+        "Arcade Hecarim",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1163,
+    "skins_shards": [
+      [
+        "Bee'Maw",
+        "EPIC"
+      ],
+      [
+        "Warring Kingdoms Garen",
+        "EPIC"
+      ],
+      [
+        "Urgot the Clogfather",
+        "EPIC"
+      ],
+      [
+        "Space Groove Zac",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1164,
+    "skins_shards": [
+      [
+        "Obsidian Malphite",
+        "DEFAULT"
+      ],
+      [
+        "Baron Von Veigar",
+        "DEFAULT"
+      ],
+      [
+        "Sweeper Rammus",
+        "DEFAULT"
+      ],
+      [
+        "SKT T1 Renekton",
+        "DEFAULT"
+      ],
+      [
+        "Groovy Zilean",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1165,
+    "skins_shards": [
+      [
+        "PsyOps Vladimir",
+        "EPIC"
+      ],
+      [
+        "Hired Gun Graves",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1166,
+    "skins_shards": [
+      [
+        "Empyrean Malzahar",
+        "EPIC"
+      ],
+      [
+        "Battle Academia Garen",
+        "EPIC"
+      ],
+      [
+        "Hot Rod Corki",
+        "DEFAULT"
+      ],
+      [
+        "Firecracker Ashe",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1167,
+    "skins_shards": [
+      [
+        "Dragonwing Corki",
+        "DEFAULT"
+      ],
+      [
+        "Arcana Tahm Kench",
+        "EPIC"
+      ],
+      [
+        "Infernal Vel'Koz",
+        "EPIC"
+      ],
+      [
+        "Snow Day Syndra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1168,
+    "skins_shards": [
+      [
+        "Eternal Aspect Leona",
+        "LEGENDARY"
+      ],
+      [
+        "Shan Hai Scrolls Jhin",
+        "EPIC"
+      ],
+      [
+        "Special Weapon Zac",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1169,
+    "skins_shards": [
+      [
+        "Snow Bunny Nidalee",
+        "DEFAULT"
+      ],
+      [
+        "Battle Boss Brand",
+        "EPIC"
+      ],
+      [
+        "Dumpling Darlings Seraphine",
+        "EPIC"
+      ],
+      [
+        "Runeborn Xerath",
+        "DEFAULT"
+      ],
+      [
+        "Sweetheart Annie",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1170,
+    "skins_shards": [
+      [
+        "Petals of Spring Lillia",
+        "LEGENDARY"
       ],
       [
         "Zesty Dip Zac",
         "EPIC"
       ],
       [
-        "Mythmaker Zyra",
+        "iG Kai'Sa",
+        "EPIC"
+      ],
+      [
+        "Pulsefire Ezreal",
+        "ULTIMATE"
+      ]
+    ]
+  },
+  {
+    "id": 1171,
+    "skins_shards": [
+      [
+        "Battlecast Vel'Koz",
+        "EPIC"
+      ],
+      [
+        "Worlds 2019 Ryze",
+        "EPIC"
+      ],
+      [
+        "Worldbreaker Nautilus",
+        "DEFAULT"
+      ],
+      [
+        "HEARTSTEEL Live My Life K'Sante",
+        "EPIC"
+      ],
+      [
+        "Dynasty Ahri",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1172,
+    "skins_shards": [
+      [
+        "Battle Academia Leona",
+        "EPIC"
+      ],
+      [
+        "Faerie Queen Karma",
+        "LEGENDARY"
+      ],
+      [
+        "Yuubee",
         "EPIC"
       ]
     ]
   },
   {
-    "id": 622,
+    "id": 1173,
     "skins_shards": [
       [
-        "Pool Party Twitch",
+        "Crimson Elite Talon",
+        "DEFAULT"
+      ],
+      [
+        "Dark Star Thresh",
+        "LEGENDARY"
+      ],
+      [
+        "Chosen of the Wolf Kindred",
         "EPIC"
       ],
       [
-        "Mythmaker Nami",
+        "Battle Academia Kayn",
         "EPIC"
       ],
       [
-        "Dawnbringer Renekton",
+        "T1 Varus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1174,
+    "skins_shards": [
+      [
+        "Shockblade Shen",
         "EPIC"
       ],
       [
-        "Coven Ashe",
+        "Dunkmaster Ivern",
+        "EPIC"
+      ],
+      [
+        "Pandemonium Kindred",
+        "EPIC"
+      ],
+      [
+        "Warmonger Sion",
+        "DEFAULT"
+      ],
+      [
+        "Corsair Quinn",
+        "DEFAULT"
+      ],
+      [
+        "iG Fiora",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1176,
+    "skins_shards": [
+      [
+        "Meowkai",
+        "EPIC"
+      ],
+      [
+        "Nightbringer Aphelios",
+        "EPIC"
+      ],
+      [
+        "Mr. Mundoverse",
+        "DEFAULT"
+      ],
+      [
+        "PROJECT: Jinx",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1177,
+    "skins_shards": [
+      [
+        "Eternal Dragon Brand",
+        "EPIC"
+      ],
+      [
+        "Royal Shaco",
+        "DEFAULT"
+      ],
+      [
+        "Pumpkin Prince Amumu",
+        "EPIC"
+      ],
+      [
+        "Kibble-Head Kled",
+        "EPIC"
+      ],
+      [
+        "General Wukong",
+        "DEFAULT"
+      ],
+      [
+        "Arcane Vander Warwick",
+        "EPIC"
+      ],
+      [
+        "Odyssey Kha'Zix",
+        "EPIC"
+      ],
+      [
+        "Bewitching Fiora",
+        "EPIC"
+      ],
+      [
+        "Heartseeker Lucian",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Ahri",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1178,
+    "skins_shards": [
+      [
+        "Bandito Fiddlesticks",
+        "DEFAULT"
+      ],
+      [
+        "Dragonmancer Rakan",
+        "EPIC"
+      ],
+      [
+        "Bewitching Senna",
+        "EPIC"
+      ],
+      [
+        "Infernal Shen",
+        "EPIC"
+      ],
+      [
+        "Valkyrie Leona",
+        "DEFAULT"
+      ],
+      [
+        "Battle Princess Annie",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1179,
+    "skins_shards": [
+      [
+        "Infernal Nasus",
+        "LEGENDARY"
+      ],
+      [
+        "PROJECT: Vayne",
+        "LEGENDARY"
+      ],
+      [
+        "General Wukong",
+        "DEFAULT"
+      ],
+      [
+        "Snow Day Syndra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1180,
+    "skins_shards": [
+      [
+        "T1 Yone",
+        "EPIC"
+      ],
+      [
+        "Kennen M.D.",
+        "DEFAULT"
+      ],
+      [
+        "Marauder Xin Zhao",
+        "EPIC"
+      ],
+      [
+        "Void Bringer Illaoi",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1181,
+    "skins_shards": [
+      [
+        "Lunar Guardian Nasus",
+        "EPIC"
+      ],
+      [
+        "Curling Veigar",
+        "DEFAULT"
+      ],
+      [
+        "Papercraft Nunu & Willump",
+        "EPIC"
+      ],
+      [
+        "Lagoon Dragon Kai'Sa",
+        "EPIC"
+      ],
+      [
+        "Heartpiercer Fiora",
+        "EPIC"
+      ],
+      [
+        "K/DA ALL OUT Seraphine Indie",
+        "ULTIMATE"
+      ]
+    ]
+  },
+  {
+    "id": 1182,
+    "skins_shards": [
+      [
+        "Inkshadow Udyr",
+        "EPIC"
+      ],
+      [
+        "Astronaut Veigar",
+        "EPIC"
+      ],
+      [
+        "Valiant Sword Riven",
+        "EPIC"
+      ],
+      [
+        "Sultan Tryndamere",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1183,
+    "skins_shards": [
+      [
+        "Pool Party Rek'Sai",
+        "EPIC"
+      ],
+      [
+        "Void Bringer Illaoi",
+        "EPIC"
+      ],
+      [
+        "Program Nami",
+        "EPIC"
+      ],
+      [
+        "Mercenary Katarina",
+        "DEFAULT"
+      ],
+      [
+        "Arcane Enemy Jinx",
+        "DEFAULT"
+      ],
+      [
+        "Corsair Quinn",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1184,
+    "skins_shards": [
+      [
+        "Debonair Leona",
+        "EPIC"
+      ],
+      [
+        "Dragonslayer Pantheon",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Elise",
+        "DEFAULT"
+      ],
+      [
+        "Full Metal Pantheon",
+        "DEFAULT"
+      ],
+      [
+        "Dreadnova Gangplank",
+        "EPIC"
+      ],
+      [
+        "Strike Commander Camille",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1185,
+    "skins_shards": [
+      [
+        "Winter Wonder Orianna",
+        "DEFAULT"
+      ],
+      [
+        "Broken Covenant Rakan",
+        "EPIC"
+      ],
+      [
+        "Sea Hunter Aatrox",
+        "DEFAULT"
+      ],
+      [
+        "Warhound Warwick",
+        "EPIC"
+      ],
+      [
+        "Astronaut Maokai",
+        "EPIC"
+      ],
+      [
+        "Blade Queen Lissandra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1186,
+    "skins_shards": [
+      [
+        "Dragonslayer Vayne",
+        "DEFAULT"
+      ],
+      [
+        "EDG Aphelios",
+        "EPIC"
+      ],
+      [
+        "Snow Day Singed",
+        "DEFAULT"
+      ],
+      [
+        "SKT T1 Zac",
+        "EPIC"
+      ],
+      [
+        "Blade Queen Lissandra",
+        "EPIC"
+      ],
+      [
+        "Sentinel Rengar",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1187,
+    "skins_shards": [
+      [
+        "Infernal Kennen",
+        "EPIC"
+      ],
+      [
+        "Scarlet Hammer Poppy",
+        "DEFAULT"
+      ],
+      [
+        "Infernal Nasus",
+        "LEGENDARY"
+      ],
+      [
+        "Attorney Azir",
+        "EPIC"
+      ],
+      [
+        "Grill Master Braum",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1188,
+    "skins_shards": [
+      [
+        "Shiba Yuumi",
+        "EPIC"
+      ],
+      [
+        "Sad Robot Amumu",
+        "EPIC"
+      ],
+      [
+        "Divine Soraka",
+        "DEFAULT"
+      ],
+      [
+        "Aether Wing Kayle",
+        "LEGENDARY"
+      ],
+      [
+        "Elementalist Lux",
+        "ULTIMATE"
+      ]
+    ]
+  },
+  {
+    "id": 1189,
+    "skins_shards": [
+      [
+        "Cafe Cuties Gwen",
+        "EPIC"
+      ],
+      [
+        "Thunder Lord Ornn",
+        "EPIC"
+      ],
+      [
+        "Noxus Hunter Anivia",
+        "DEFAULT"
+      ],
+      [
+        "Full Metal Jayce",
+        "EPIC"
+      ],
+      [
+        "Runeborn Xerath",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1190,
+    "skins_shards": [
+      [
+        "Headhunter Akali",
+        "EPIC"
+      ],
+      [
+        "Sweetheart Xayah",
+        "EPIC"
+      ],
+      [
+        "Infernal Karma",
+        "EPIC"
+      ],
+      [
+        "Freljord Ashe",
+        "DEFAULT"
+      ],
+      [
+        "Muse Sona",
+        "DEFAULT"
+      ],
+      [
+        "Battle Boss Ziggs",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1191,
+    "skins_shards": [
+      [
+        "Arcane Commander Caitlyn",
+        "EPIC"
+      ],
+      [
+        "Lord Darius",
+        "DEFAULT"
+      ],
+      [
+        "Spirit Blossom Ahri",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1192,
+    "skins_shards": [
+      [
+        "Spirit Blossom Aphelios",
+        "EPIC"
+      ],
+      [
+        "Battle Bear Illaoi",
+        "EPIC"
+      ],
+      [
+        "Old Saint Zilean",
+        "DEFAULT"
+      ],
+      [
+        "Kibble-Head Kled",
+        "EPIC"
+      ],
+      [
+        "Arcane Vander Warwick",
+        "EPIC"
+      ],
+      [
+        "Annie in Wonderland",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1193,
+    "skins_shards": [
+      [
+        "HEARTSTEEL Yone",
+        "EPIC"
+      ],
+      [
+        "Battle Academia Caitlyn",
+        "LEGENDARY"
+      ],
+      [
+        "Choncc Kench",
+        "EPIC"
+      ],
+      [
+        "Ravager Nocturne",
+        "DEFAULT"
+      ],
+      [
+        "Pool Party Braum",
+        "EPIC"
+      ],
+      [
+        "Nightbringer Kayn",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1194,
+    "skins_shards": [
+      [
+        "Chosen Master Yi",
+        "DEFAULT"
+      ],
+      [
+        "Lunar Guardian Kha'Zix",
         "EPIC"
       ],
       [
@@ -2552,43 +2634,2214 @@
     ]
   },
   {
-    "id": 624,
+    "id": 1195,
     "skins_shards": [
       [
-        "Siren Cassiopeia",
-        "DEFAULT"
-      ],
-      [
-        "Arcane Commander Caitlyn",
+        "PROJECT: Leona",
         "EPIC"
       ],
       [
-        "King Beegar",
+        "Porcelain Protector Ezreal",
+        "LEGENDARY"
+      ],
+      [
+        "Thunder Lord Ornn",
         "EPIC"
       ],
       [
-        "Infiltrator Irelia",
-        "DEFAULT"
-      ],
-      [
-        "Blood Moon Sivir",
+        "Mythmaker Galio",
         "EPIC"
       ],
       [
-        "Cafe Cuties Lulu",
+        "Sweetheart Rakan",
+        "EPIC"
+      ],
+      [
+        "Spirit Blossom Yasuo",
+        "EPIC"
+      ],
+      [
+        "Super Galaxy Shyvana",
         "EPIC"
       ]
     ]
   },
   {
-    "id": 625,
+    "id": 1196,
+    "skins_shards": [
+      [
+        "Prestigious LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Space Groove Rumble",
+        "EPIC"
+      ],
+      [
+        "Worldbreaker Sion",
+        "EPIC"
+      ],
+      [
+        "Atlantean Syndra",
+        "DEFAULT"
+      ],
+      [
+        "Death Blossom Kha'Zix",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1198,
+    "skins_shards": [
+      [
+        "Obsidian Malphite",
+        "DEFAULT"
+      ],
+      [
+        "Battle Bear Illaoi",
+        "EPIC"
+      ],
+      [
+        "Zombie Nunu & Willump",
+        "EPIC"
+      ],
+      [
+        "Solar Eclipse Sejuani",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1199,
+    "skins_shards": [
+      [
+        "Space Groove Blitz & Crank",
+        "LEGENDARY"
+      ],
+      [
+        "Battle Queen Rell",
+        "EPIC"
+      ],
+      [
+        "Primal Ambush Sivir",
+        "EPIC"
+      ],
+      [
+        "Dragonmancer Fiora",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1200,
+    "skins_shards": [
+      [
+        "Coven Nilah",
+        "EPIC"
+      ],
+      [
+        "Wild Card Shaco",
+        "DEFAULT"
+      ],
+      [
+        "Shadowfire Kindred",
+        "EPIC"
+      ],
+      [
+        "High Noon Mordekaiser",
+        "EPIC"
+      ],
+      [
+        "Warden Quinn",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1201,
+    "skins_shards": [
+      [
+        "Deep Sea Kog'Maw",
+        "DEFAULT"
+      ],
+      [
+        "Pandemonium Kindred",
+        "EPIC"
+      ],
+      [
+        "Coven Syndra",
+        "EPIC"
+      ],
+      [
+        "Dragon Sorceress Zyra",
+        "EPIC"
+      ],
+      [
+        "Bioforge Darius",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1202,
+    "skins_shards": [
+      [
+        "Odyssey Twisted Fate",
+        "EPIC"
+      ],
+      [
+        "Demon Vi",
+        "EPIC"
+      ],
+      [
+        "Zombie Ryze",
+        "DEFAULT"
+      ],
+      [
+        "PROJECT: Fiora",
+        "EPIC"
+      ],
+      [
+        "Defender Leona",
+        "DEFAULT"
+      ],
+      [
+        "Traditional Sejuani",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1203,
+    "skins_shards": [
+      [
+        "Red Card Katarina",
+        "DEFAULT"
+      ],
+      [
+        "Mecha Kingdoms Draven",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1204,
+    "skins_shards": [
+      [
+        "Bandito Fiddlesticks",
+        "DEFAULT"
+      ],
+      [
+        "Porcelain Amumu",
+        "EPIC"
+      ],
+      [
+        "Fae Dragon Ashe",
+        "EPIC"
+      ],
+      [
+        "Spirit Blossom Hwei",
+        "EPIC"
+      ],
+      [
+        "TPA Nunu & Willump",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1205,
+    "skins_shards": [
+      [
+        "SSG Ezreal",
+        "EPIC"
+      ],
+      [
+        "High Noon Senna",
+        "LEGENDARY"
+      ],
+      [
+        "Pengu Cosplay Tristana",
+        "EPIC"
+      ],
+      [
+        "Professor Ryze",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1206,
+    "skins_shards": [
+      [
+        "Conqueror Jax",
+        "EPIC"
+      ],
+      [
+        "Coven Ashe",
+        "EPIC"
+      ],
+      [
+        "Odyssey Karma",
+        "EPIC"
+      ],
+      [
+        "Soul Reaver Draven",
+        "EPIC"
+      ],
+      [
+        "Ice Drake Shyvana",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1207,
+    "skins_shards": [
+      [
+        "Primal Ambush Riven",
+        "EPIC"
+      ],
+      [
+        "Fnatic Jarvan IV",
+        "DEFAULT"
+      ],
+      [
+        "HEARTSTEEL Aphelios",
+        "EPIC"
+      ],
+      [
+        "PsyOps Zed",
+        "EPIC"
+      ],
+      [
+        "Masque of the Black Rose Samira",
+        "EPIC"
+      ],
+      [
+        "Firecracker Ashe",
+        "EPIC"
+      ],
+      [
+        "Pentakill III: Lost Chapter Olaf",
+        "EPIC"
+      ],
+      [
+        "Spirit Blossom Ahri",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1208,
+    "skins_shards": [
+      [
+        "Freljord Rammus",
+        "DEFAULT"
+      ],
+      [
+        "Star Guardian Miss Fortune",
+        "EPIC"
+      ],
+      [
+        "Conqueror Varus",
+        "DEFAULT"
+      ],
+      [
+        "Zombie Slayer Jinx",
+        "EPIC"
+      ],
+      [
+        "Headhunter Rengar",
+        "DEFAULT"
+      ],
+      [
+        "Dragonslayer Kayle",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1209,
+    "skins_shards": [
+      [
+        "Pool Party Orianna",
+        "EPIC"
+      ],
+      [
+        "Lunar Guardian Malphite",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Xayah",
+        "LEGENDARY"
+      ],
+      [
+        "Dark Star Kai'Sa",
+        "EPIC"
+      ],
+      [
+        "Cosmic Blade Master Yi",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1210,
+    "skins_shards": [
+      [
+        "SKT T1 Renekton",
+        "DEFAULT"
+      ],
+      [
+        "Cafe Cuties Bard",
+        "EPIC"
+      ],
+      [
+        "Astronaut Corki",
+        "EPIC"
+      ],
+      [
+        "Marauder Kled",
+        "EPIC"
+      ],
+      [
+        "Headhunter Rengar",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1211,
+    "skins_shards": [
+      [
+        "Bandito Fiddlesticks",
+        "DEFAULT"
+      ],
+      [
+        "Bilgerat Rumble",
+        "DEFAULT"
+      ],
+      [
+        "Withered Rose Elise",
+        "EPIC"
+      ],
+      [
+        "Guqin Sona",
+        "DEFAULT"
+      ],
+      [
+        "SKT T1 Nami",
+        "EPIC"
+      ],
+      [
+        "Arcane Firelight Ekko",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1212,
+    "skins_shards": [
+      [
+        "Cosmic Flight Anivia",
+        "EPIC"
+      ],
+      [
+        "Lunar Beast Viego",
+        "EPIC"
+      ],
+      [
+        "Winterblessed Warwick",
+        "EPIC"
+      ],
+      [
+        "Iron Inquisitor Kayle",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1213,
+    "skins_shards": [
+      [
+        "Coven Akali",
+        "EPIC"
+      ],
+      [
+        "Dreadknight Nasus",
+        "DEFAULT"
+      ],
+      [
+        "Arclight Varus",
+        "DEFAULT"
+      ],
+      [
+        "Aether Wing Kayle",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1214,
+    "skins_shards": [
+      [
+        "Blackfrost Renekton",
+        "EPIC"
+      ],
+      [
+        "Coral Reef Malphite",
+        "DEFAULT"
+      ],
+      [
+        "Marauder Kalista",
+        "EPIC"
+      ],
+      [
+        "Inkshadow Kai'Sa",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1215,
+    "skins_shards": [
+      [
+        "Broken Covenant Nocturne",
+        "EPIC"
+      ],
+      [
+        "Nightbringer Aphelios",
+        "EPIC"
+      ],
+      [
+        "Old God Warwick",
+        "EPIC"
+      ],
+      [
+        "Porcelain Lissandra",
+        "EPIC"
+      ],
+      [
+        "Pulsefire Fiora",
+        "EPIC"
+      ],
+      [
+        "Winterblessed Annie",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1216,
+    "skins_shards": [
+      [
+        "Blood Moon Akali",
+        "DEFAULT"
+      ],
+      [
+        "Challenger Nidalee",
+        "DEFAULT"
+      ],
+      [
+        "Heartseeker Vayne",
+        "DEFAULT"
+      ],
+      [
+        "Blood Moon Twisted Fate",
+        "EPIC"
+      ],
+      [
+        "Arcane Inventor Jayce",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1217,
+    "skins_shards": [
+      [
+        "Infernal Kennen",
+        "EPIC"
+      ],
+      [
+        "Brick Toy Corki",
+        "EPIC"
+      ],
+      [
+        "Guardian of the Sands Janna",
+        "EPIC"
+      ],
+      [
+        "Noxus Hunter Anivia",
+        "DEFAULT"
+      ],
+      [
+        "Mecha Aatrox",
+        "EPIC"
+      ],
+      [
+        "Bittersweet Lulu",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1218,
+    "skins_shards": [
+      [
+        "Mythmaker Nami",
+        "EPIC"
+      ],
+      [
+        "Lunar Empress Qiyana",
+        "EPIC"
+      ],
+      [
+        "Street Demons Briar",
+        "EPIC"
+      ],
+      [
+        "Arcana Tahm Kench",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1219,
+    "skins_shards": [
+      [
+        "Broken Covenant Aurora",
+        "EPIC"
+      ],
+      [
+        "Galactic Nasus",
+        "DEFAULT"
+      ],
+      [
+        "Blood Moon Katarina",
+        "EPIC"
+      ],
+      [
+        "Imperial Xin Zhao",
+        "DEFAULT"
+      ],
+      [
+        "Commando Lux",
+        "DEFAULT"
+      ],
+      [
+        "Empyrean Zac",
+        "EPIC"
+      ],
+      [
+        "Battle Academia Jayce",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1220,
+    "skins_shards": [
+      [
+        "Battle Boss Blitzcrank",
+        "EPIC"
+      ],
+      [
+        "Thunder Lord Ornn",
+        "EPIC"
+      ],
+      [
+        "Warring Kingdoms Tryndamere",
+        "DEFAULT"
+      ],
+      [
+        "Blood Moon Diana",
+        "EPIC"
+      ],
+      [
+        "Solar Eclipse Sejuani",
+        "EPIC"
+      ],
+      [
+        "Firecracker Sejuani",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1221,
+    "skins_shards": [
+      [
+        "Junkyard Trundle",
+        "DEFAULT"
+      ],
+      [
+        "Bewitching Tristana",
+        "EPIC"
+      ],
+      [
+        "Moo Cow Alistar",
+        "DEFAULT"
+      ],
+      [
+        "Snow Moon Ahri",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1222,
+    "skins_shards": [
+      [
+        "Program LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Mercenary Katarina",
+        "DEFAULT"
+      ],
+      [
+        "PsyOps Samira",
+        "EPIC"
+      ],
+      [
+        "Blade Queen Lissandra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1223,
+    "skins_shards": [
+      [
+        "Full Metal Pantheon",
+        "DEFAULT"
+      ],
+      [
+        "Outback Renekton",
+        "DEFAULT"
+      ],
+      [
+        "Dragon Knight Mordekaiser",
+        "DEFAULT"
+      ],
+      [
+        "Winter Wonder Soraka",
+        "EPIC"
+      ],
+      [
+        "Forsaken Jayce",
+        "EPIC"
+      ],
+      [
+        "Dark Star Kha'Zix",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1224,
+    "skins_shards": [
+      [
+        "DRX Maokai",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Ekko",
+        "EPIC"
+      ],
+      [
+        "Dawnbringer Soraka",
+        "LEGENDARY"
+      ],
+      [
+        "Northern Storm Volibear",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1225,
+    "skins_shards": [
+      [
+        "Faerie Court Milio",
+        "EPIC"
+      ],
+      [
+        "Shan Hai Scrolls Neeko",
+        "EPIC"
+      ],
+      [
+        "Cafe Cuties Sivir",
+        "EPIC"
+      ],
+      [
+        "PsyOps Master Yi",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1226,
+    "skins_shards": [
+      [
+        "Battle Boss Brand",
+        "EPIC"
+      ],
+      [
+        "Almost-Prom King Amumu",
+        "DEFAULT"
+      ],
+      [
+        "Candy Cane Miss Fortune",
+        "DEFAULT"
+      ],
+      [
+        "Celestine Soraka",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1227,
+    "skins_shards": [
+      [
+        "Dark Candy Fiddlesticks",
+        "DEFAULT"
+      ],
+      [
+        "Re-Gifted Amumu",
+        "DEFAULT"
+      ],
+      [
+        "Masque of the Black Rose Vladimir",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Senna",
+        "EPIC"
+      ],
+      [
+        "PROJECT: Sejuani",
+        "EPIC"
+      ],
+      [
+        "Leprechaun Veigar",
+        "DEFAULT"
+      ],
+      [
+        "Super Galaxy Annie",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1235,
+    "skins_shards": [
+      [
+        "SKT T1 Vayne",
+        "DEFAULT"
+      ],
+      [
+        "Esports Fan Trundle",
+        "EPIC"
+      ],
+      [
+        "Constable Trundle",
+        "DEFAULT"
+      ],
+      [
+        "Odyssey Yasuo",
+        "EPIC"
+      ],
+      [
+        "Battle Professor Graves",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1236,
+    "skins_shards": [
+      [
+        "Heartseeker Yuumi",
+        "EPIC"
+      ],
+      [
+        "Prehistoric Anivia",
+        "DEFAULT"
+      ],
+      [
+        "Pool Party Miss Fortune",
+        "EPIC"
+      ],
+      [
+        "Dragonmancer Fiora",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1237,
+    "skins_shards": [
+      [
+        "Star Nemesis Fiddlesticks",
+        "EPIC"
+      ],
+      [
+        "Soul Fighter Pyke",
+        "EPIC"
+      ],
+      [
+        "Heartache Amumu",
+        "EPIC"
+      ],
+      [
+        "Loch Ness Cho'Gath",
+        "DEFAULT"
+      ],
+      [
+        "Sugar Rush Zilean",
+        "EPIC"
+      ],
+      [
+        "Arcane Enemy Jinx",
+        "DEFAULT"
+      ],
+      [
+        "Moo Cow Alistar",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1238,
+    "skins_shards": [
+      [
+        "Iron Solari Leona",
+        "DEFAULT"
+      ],
+      [
+        "Gragas Caskbreaker",
+        "DEFAULT"
+      ],
+      [
+        "Pool Party Orianna",
+        "EPIC"
+      ],
+      [
+        "Winter Wonder Neeko",
+        "EPIC"
+      ],
+      [
+        "Bard Bard",
+        "DEFAULT"
+      ],
+      [
+        "Infernal Ashe",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1239,
+    "skins_shards": [
+      [
+        "Sorceress Lux",
+        "DEFAULT"
+      ],
+      [
+        "Resistance Yorick",
+        "EPIC"
+      ],
+      [
+        "Armored Titan Nasus",
+        "EPIC"
+      ],
+      [
+        "Arcane Vander Warwick",
+        "EPIC"
+      ],
+      [
+        "Snowstorm Sivir",
+        "DEFAULT"
+      ],
+      [
+        "Lagoon Dragon Kai'Sa",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1240,
+    "skins_shards": [
+      [
+        "Dragonblade Talon",
+        "DEFAULT"
+      ],
+      [
+        "Cafe Cuties Poppy",
+        "EPIC"
+      ],
+      [
+        "Bilgewater Katarina",
+        "DEFAULT"
+      ],
+      [
+        "Coven Morgana",
+        "LEGENDARY"
+      ],
+      [
+        "Astronaut Fizz",
+        "EPIC"
+      ],
+      [
+        "Coven Ahri",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1241,
+    "skins_shards": [
+      [
+        "Arcade Riven",
+        "EPIC"
+      ],
+      [
+        "Space Groove Nasus",
+        "EPIC"
+      ],
+      [
+        "Sentinel Olaf",
+        "EPIC"
+      ],
+      [
+        "Soul Fighter Sett",
+        "EPIC"
+      ],
+      [
+        "Mythmaker Jhin",
+        "LEGENDARY"
+      ],
+      [
+        "Soul Fighter Samira",
+        "ULTIMATE"
+      ]
+    ]
+  },
+  {
+    "id": 1242,
+    "skins_shards": [
+      [
+        "T1 Orianna",
+        "EPIC"
+      ],
+      [
+        "Death Sworn Katarina",
+        "EPIC"
+      ],
+      [
+        "Astronaut Maokai",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Xayah",
+        "LEGENDARY"
+      ],
+      [
+        "Earthrune Skarner",
+        "EPIC"
+      ],
+      [
+        "Breadsticks Irelia",
+        "EPIC"
+      ],
+      [
+        "Beast Hunter Sejuani",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1243,
+    "skins_shards": [
+      [
+        "Star Guardian Janna",
+        "EPIC"
+      ],
+      [
+        "Dragonmancer Rakan",
+        "EPIC"
+      ],
+      [
+        "Shiba Yuumi",
+        "EPIC"
+      ],
+      [
+        "Demon Vi",
+        "EPIC"
+      ],
+      [
+        "High Noon Hecarim",
+        "EPIC"
+      ],
+      [
+        "Chosen Master Yi",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1244,
     "skins_shards": [
       [
         "Crimson Elite Riven",
         "DEFAULT"
       ],
       [
-        "Mecha Kingdoms Sett",
+        "Arcane Councilor Mel",
+        "EPIC"
+      ],
+      [
+        "Battle Academia Katarina",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Xayah",
+        "LEGENDARY"
+      ],
+      [
+        "Toxic Dr. Mundo",
+        "DEFAULT"
+      ],
+      [
+        "PROJECT: Sivir",
+        "EPIC"
+      ],
+      [
+        "Blackfrost Sion",
+        "EPIC"
+      ],
+      [
+        "Blood Moon Ryze",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1245,
+    "skins_shards": [
+      [
+        "Commando Garen",
+        "DEFAULT"
+      ],
+      [
+        "Inkshadow Renekton",
+        "EPIC"
+      ],
+      [
+        "PROJECT: Renekton",
+        "LEGENDARY"
+      ],
+      [
+        "DRX Kindred",
+        "EPIC"
+      ],
+      [
+        "Cyber Pop Zoe",
+        "EPIC"
+      ],
+      [
+        "Cafe Cuties Gwen",
+        "EPIC"
+      ],
+      [
+        "Grand Reckoning Sion",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1246,
+    "skins_shards": [
+      [
+        "Pulsefire Pantheon",
+        "EPIC"
+      ],
+      [
+        "Fright Night Pyke",
+        "EPIC"
+      ],
+      [
+        "Faerie Court Seraphine",
+        "EPIC"
+      ],
+      [
+        "Heartseeker Orianna",
+        "EPIC"
+      ],
+      [
+        "Arcade Kai'Sa",
+        "EPIC"
+      ],
+      [
+        "Faerie Court Fiora",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1247,
+    "skins_shards": [
+      [
+        "Blood Moon Kennen",
+        "DEFAULT"
+      ],
+      [
+        "Karate Kennen",
+        "DEFAULT"
+      ],
+      [
+        "Empyrean Nocturne",
+        "EPIC"
+      ],
+      [
+        "DRX Kindred",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1248,
+    "skins_shards": [
+      [
+        "Dark Star Jarvan IV",
+        "EPIC"
+      ],
+      [
+        "Old God Nocturne",
+        "EPIC"
+      ],
+      [
+        "Frostblade Irelia",
+        "DEFAULT"
+      ],
+      [
+        "Porcelain Kindred",
+        "EPIC"
+      ],
+      [
+        "Panda Teemo",
+        "DEFAULT"
+      ],
+      [
+        "Panda Annie",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1249,
+    "skins_shards": [
+      [
+        "Spooky Gangplank",
+        "DEFAULT"
+      ],
+      [
+        "Wild Card Shaco",
+        "DEFAULT"
+      ],
+      [
+        "Little Demon Tristana",
+        "EPIC"
+      ],
+      [
+        "Blood Moon Master Yi",
+        "EPIC"
+      ],
+      [
+        "Spirit Blossom Springs Ahri",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1250,
+    "skins_shards": [
+      [
+        "Shan Hai Scrolls Neeko",
+        "EPIC"
+      ],
+      [
+        "Dark Star Sylas",
+        "LEGENDARY"
+      ],
+      [
+        "Cosmic Matriarch Bel'Veth",
+        "EPIC"
+      ],
+      [
+        "Infernal Galio",
+        "EPIC"
+      ],
+      [
+        "Ocean Song Jinx",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1251,
+    "skins_shards": [
+      [
+        "Leopard Nidalee",
+        "DEFAULT"
+      ],
+      [
+        "Empyrean Jax",
+        "EPIC"
+      ],
+      [
+        "DRX Kindred",
+        "EPIC"
+      ],
+      [
+        "Snow Day Syndra",
+        "EPIC"
+      ],
+      [
+        "Admiral Glasc",
+        "EPIC"
+      ],
+      [
+        "Space Groove Lissandra",
+        "EPIC"
+      ],
+      [
+        "Broken Covenant Cho'Gath",
+        "EPIC"
+      ],
+      [
+        "Pandemonium Annie",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1252,
+    "skins_shards": [
+      [
+        "Primal Ambush Talon",
+        "EPIC"
+      ],
+      [
+        "Worldbreaker Nasus",
+        "DEFAULT"
+      ],
+      [
+        "Star Nemesis Morgana",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Jax",
+        "DEFAULT"
+      ],
+      [
+        "Worlds 2017 Ashe",
+        "EPIC"
+      ],
+      [
+        "Fisherman Fizz",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1253,
+    "skins_shards": [
+      [
+        "SSW Talon",
+        "DEFAULT"
+      ],
+      [
+        "Nightbringer Vladimir",
+        "EPIC"
+      ],
+      [
+        "Heartseeker Orianna",
+        "EPIC"
+      ],
+      [
+        "Soul Fighter Pyke",
+        "EPIC"
+      ],
+      [
+        "iG Rakan",
+        "EPIC"
+      ],
+      [
+        "Sentinel Irelia",
+        "EPIC"
+      ],
+      [
+        "Immortal Journey Sona",
+        "EPIC"
+      ],
+      [
+        "Pentakill III: Lost Chapter Karthus",
+        "EPIC"
+      ],
+      [
+        "Nunu & Willump Bot",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1254,
+    "skins_shards": [
+      [
+        "T1 Orianna",
+        "EPIC"
+      ],
+      [
+        "Witch's Brew Blitzcrank",
+        "EPIC"
+      ],
+      [
+        "Pool Party Zoe",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Quinn",
+        "EPIC"
+      ],
+      [
+        "Dark Valkyrie Diana",
+        "DEFAULT"
+      ],
+      [
+        "High Noon Hecarim",
+        "EPIC"
+      ],
+      [
+        "Pug Trainer Sejuani",
+        "EPIC"
+      ],
+      [
+        "Thunder Lord Volibear",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1255,
+    "skins_shards": [
+      [
+        "Prehistoric Cho'Gath",
+        "DEFAULT"
+      ],
+      [
+        "Blood Moon Zed",
+        "EPIC"
+      ],
+      [
+        "Corrupted Petricite Xerath",
+        "EPIC"
+      ],
+      [
+        "Aether Wing Kayle",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1256,
+    "skins_shards": [
+      [
+        "Empyrean Malzahar",
+        "EPIC"
+      ],
+      [
+        "Battle Lion Leona",
+        "EPIC"
+      ],
+      [
+        "Firecracker Yuumi",
+        "EPIC"
+      ],
+      [
+        "Mythmaker Nami",
+        "EPIC"
+      ],
+      [
+        "Cursed Revenant Nocturne",
+        "DEFAULT"
+      ],
+      [
+        "Sea Hunter Aatrox",
+        "DEFAULT"
+      ],
+      [
+        "Spirit Blossom Varus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1257,
+    "skins_shards": [
+      [
+        "Bewitching Poppy",
+        "EPIC"
+      ],
+      [
+        "Pool Party Heimerdinger",
+        "EPIC"
+      ],
+      [
+        "Pool Party Malphite",
+        "EPIC"
+      ],
+      [
+        "Blood Moon Twisted Fate",
+        "EPIC"
+      ],
+      [
+        "Dragon Trainer Lulu",
+        "EPIC"
+      ],
+      [
+        "Captain Volibear",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1258,
+    "skins_shards": [
+      [
+        "Inkshadow Pyke",
+        "EPIC"
+      ],
+      [
+        "High Noon Evelynn",
+        "EPIC"
+      ],
+      [
+        "Space Groove Blitz & Crank",
+        "LEGENDARY"
+      ],
+      [
+        "Arcane Undercity Vi",
+        "DEFAULT"
+      ],
+      [
+        "Faerie Court Milio",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Jinx",
+        "LEGENDARY"
+      ],
+      [
+        "Rain Shepherd Fizz",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1259,
+    "skins_shards": [
+      [
+        "TPA Ezreal",
+        "DEFAULT"
+      ],
+      [
+        "SSG Jarvan IV",
+        "EPIC"
+      ],
+      [
+        "Battle Academia Katarina",
+        "EPIC"
+      ],
+      [
+        "Constable Trundle",
+        "DEFAULT"
+      ],
+      [
+        "Furyhorn Cosplay Veigar",
+        "EPIC"
+      ],
+      [
+        "Spirit Blossom Kayle",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1260,
+    "skins_shards": [
+      [
+        "Beezahar",
+        "EPIC"
+      ],
+      [
+        "Oktoberfest Gragas",
+        "DEFAULT"
+      ],
+      [
+        "Pentakill Karthus",
+        "DEFAULT"
+      ],
+      [
+        "Chemtech Tryndamere",
+        "DEFAULT"
+      ],
+      [
+        "High Noon Jhin",
+        "EPIC"
+      ],
+      [
+        "PsyOps Master Yi",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1261,
+    "skins_shards": [
+      [
+        "HEARTSTEEL Sett",
+        "EPIC"
+      ],
+      [
+        "Pentakill III: Lost Chapter Yorick",
+        "EPIC"
+      ],
+      [
+        "Empyrean Nocturne",
+        "EPIC"
+      ],
+      [
+        "Dark Cosmic Diana",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1262,
+    "skins_shards": [
+      [
+        "Pentakill III: Lost Chapter Yorick",
+        "EPIC"
+      ],
+      [
+        "Lunar Guardian Nasus",
+        "EPIC"
+      ],
+      [
+        "Papercraft Anivia",
+        "EPIC"
+      ],
+      [
+        "Fright Night Annie",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1263,
+    "skins_shards": [
+      [
+        "Frozen Shen",
+        "DEFAULT"
+      ],
+      [
+        "Pentakill III: Lost Chapter Sona",
+        "EPIC"
+      ],
+      [
+        "Spooky Gangplank",
+        "DEFAULT"
+      ],
+      [
+        "Toxic Dr. Mundo",
+        "DEFAULT"
+      ],
+      [
+        "Little Knight Amumu",
+        "DEFAULT"
+      ],
+      [
+        "Firecracker Seraphine",
+        "EPIC"
+      ],
+      [
+        "Mythmaker Galio",
+        "EPIC"
+      ],
+      [
+        "Academy Darius",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1264,
+    "skins_shards": [
+      [
+        "Fiddle Me Timbers",
+        "DEFAULT"
+      ],
+      [
+        "Steel Dragon Thresh",
+        "EPIC"
+      ],
+      [
+        "Inkshadow Yone",
+        "EPIC"
+      ],
+      [
+        "Nemesis Jax",
+        "DEFAULT"
+      ],
+      [
+        "Arcanist Zoe",
+        "EPIC"
+      ],
+      [
+        "Major Ziggs",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1265,
+    "skins_shards": [
+      [
+        "Admiral Glasc",
+        "EPIC"
+      ],
+      [
+        "Charred Maokai",
+        "DEFAULT"
+      ],
+      [
+        "Inkshadow Pyke",
+        "EPIC"
+      ],
+      [
+        "Inkshadow Aurelion Sol",
+        "EPIC"
+      ],
+      [
+        "Debonair Jayce",
+        "DEFAULT"
+      ],
+      [
+        "Winged Hussar Xin Zhao",
+        "DEFAULT"
+      ],
+      [
+        "Dynasty Ahri",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1266,
+    "skins_shards": [
+      [
+        "Pool Party Jarvan IV",
+        "EPIC"
+      ],
+      [
+        "Corporate Mundo",
+        "LEGENDARY"
+      ],
+      [
+        "Barbarian Sion",
+        "DEFAULT"
+      ],
+      [
+        "HEARTSTEEL Ezreal",
+        "EPIC"
+      ],
+      [
+        "Coven Syndra",
+        "EPIC"
+      ],
+      [
+        "Program Lissandra",
+        "EPIC"
+      ],
+      [
+        "Dark Star Xerath",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1267,
+    "skins_shards": [
+      [
+        "Petals of Spring Katarina",
+        "EPIC"
+      ],
+      [
+        "Woof and Lamb Kindred",
+        "EPIC"
+      ],
+      [
+        "Winterblessed Diana",
+        "LEGENDARY"
+      ],
+      [
+        "Vandal Vladimir",
+        "DEFAULT"
+      ],
+      [
+        "Omega Squad Fizz",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1268,
+    "skins_shards": [
+      [
+        "God-King Garen",
+        "LEGENDARY"
+      ],
+      [
+        "Masque of the Black Rose Vladimir",
+        "EPIC"
+      ],
+      [
+        "Broken Covenant Vladimir",
+        "EPIC"
+      ],
+      [
+        "Prehistoric Cho'Gath",
+        "DEFAULT"
+      ],
+      [
+        "Shan Hai Scrolls Tahm Kench",
+        "EPIC"
+      ],
+      [
+        "Elderwood Gnar",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1269,
+    "skins_shards": [
+      [
+        "Constable Trundle",
+        "DEFAULT"
+      ],
+      [
+        "Elderwood Veigar",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Nami",
+        "EPIC"
+      ],
+      [
+        "Nightbringer Vladimir",
+        "EPIC"
+      ],
+      [
+        "Demacia Vice Lucian",
+        "EPIC"
+      ],
+      [
+        "Badger Teemo",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1270,
+    "skins_shards": [
+      [
+        "Cosmic Dusk Xayah",
+        "EPIC"
+      ],
+      [
+        "Deep Terror Thresh",
+        "DEFAULT"
+      ],
+      [
+        "True Damage Senna",
+        "EPIC"
+      ],
+      [
+        "Pajama Guardian Miss Fortune",
+        "EPIC"
+      ],
+      [
+        "Captain Fortune",
+        "DEFAULT"
+      ],
+      [
+        "Candy Cane Miss Fortune",
+        "DEFAULT"
+      ],
+      [
+        "Blood Moon Zyra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1271,
+    "skins_shards": [
+      [
+        "Harbinger Kassadin",
+        "DEFAULT"
+      ],
+      [
+        "Blackfrost Vel'Koz",
+        "EPIC"
+      ],
+      [
+        "Porcelain Darius",
+        "EPIC"
+      ],
+      [
+        "Cafe Cuties Annie",
+        "EPIC"
+      ],
+      [
+        "Riot Kayle",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1272,
+    "skins_shards": [
+      [
+        "Pulsefire Riven",
+        "EPIC"
+      ],
+      [
+        "Rain Shepherd Milio",
+        "EPIC"
+      ],
+      [
+        "Desperada Cassiopeia",
+        "DEFAULT"
+      ],
+      [
+        "Space Groove Ornn",
+        "EPIC"
+      ],
+      [
+        "Frost Queen Janna",
+        "DEFAULT"
+      ],
+      [
+        "Warhound Senna",
+        "EPIC"
+      ],
+      [
+        "Northern Storm Volibear",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1273,
+    "skins_shards": [
+      [
+        "PROJECT: Renekton",
+        "LEGENDARY"
+      ],
+      [
+        "Old God Ivern",
+        "EPIC"
+      ],
+      [
+        "Trick or Treat Ekko",
+        "EPIC"
+      ],
+      [
+        "Arcane Enemy Jinx",
+        "DEFAULT"
+      ],
+      [
+        "Faerie Court Soraka",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1274,
+    "skins_shards": [
+      [
+        "Renegade Talon",
+        "DEFAULT"
+      ],
+      [
+        "Masked Justice Yone",
+        "EPIC"
+      ],
+      [
+        "Mythmaker Jarvan IV",
+        "EPIC"
+      ],
+      [
+        "Zenith Games Blitzcrank",
+        "EPIC"
+      ],
+      [
+        "K/DA ALL OUT Evelynn",
+        "EPIC"
+      ],
+      [
+        "HEARTSTEEL Live My Life Kayn",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1275,
+    "skins_shards": [
+      [
+        "Winter Wonder Milio",
+        "EPIC"
+      ],
+      [
+        "Freljord Sylas",
+        "EPIC"
+      ],
+      [
+        "Warring Kingdoms Xin Zhao",
+        "EPIC"
+      ],
+      [
+        "PROJECT: Irelia",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1276,
+    "skins_shards": [
+      [
+        "Cosmic Paladin Nautilus",
+        "EPIC"
+      ],
+      [
+        "Sinful Shores Hwei",
+        "EPIC"
+      ],
+      [
+        "Arcade Ezreal",
+        "EPIC"
+      ],
+      [
+        "Prestigious LeBlanc",
+        "EPIC"
+      ],
+      [
+        "Sentinel Vayne",
+        "LEGENDARY"
+      ],
+      [
+        "Headhunter Master Yi",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1277,
+    "skins_shards": [
+      [
+        "La Ilusión Renata Glasc",
+        "EPIC"
+      ],
+      [
+        "Sandscourge Skarner",
+        "DEFAULT"
+      ],
+      [
+        "Cowgirl Miss Fortune",
+        "DEFAULT"
+      ],
+      [
+        "Lord Darius",
+        "DEFAULT"
+      ],
+      [
+        "Marauder Kled",
+        "EPIC"
+      ],
+      [
+        "Varus Swiftbolt",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1278,
+    "skins_shards": [
+      [
+        "Taric Luminshield",
+        "EPIC"
+      ],
+      [
+        "Crime City Nightmare Shaco",
+        "EPIC"
+      ],
+      [
+        "Worlds 2015 Kalista",
+        "DEFAULT"
+      ],
+      [
+        "Battle Boss Yasuo",
+        "EPIC"
+      ],
+      [
+        "Dumpling Darlings Syndra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1279,
+    "skins_shards": [
+      [
+        "Santa Gragas",
+        "DEFAULT"
+      ],
+      [
+        "Fatebreaker Malzahar",
+        "EPIC"
+      ],
+      [
+        "K/DA Evelynn",
+        "EPIC"
+      ],
+      [
+        "Chemtech Tryndamere",
+        "DEFAULT"
+      ],
+      [
+        "Queen Ashe",
+        "DEFAULT"
+      ],
+      [
+        "Spirit Blossom Zyra",
+        "EPIC"
+      ],
+      [
+        "Empyrean Brand",
+        "EPIC"
+      ],
+      [
+        "Super Galaxy Fizz",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1280,
+    "skins_shards": [
+      [
+        "Arcana Aurora",
+        "EPIC"
+      ],
+      [
+        "T1 Pyke",
+        "EPIC"
+      ],
+      [
+        "DRX Caitlyn",
+        "EPIC"
+      ],
+      [
+        "Redeemed Star Guardian Rakan",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1281,
+    "skins_shards": [
+      [
+        "Beezahar",
+        "EPIC"
+      ],
+      [
+        "Super Galaxy Nidalee",
+        "EPIC"
+      ],
+      [
+        "Curling Veigar",
+        "DEFAULT"
+      ],
+      [
+        "Spooky Gangplank",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1282,
+    "skins_shards": [
+      [
+        "Fatebreaker Malzahar",
+        "EPIC"
+      ],
+      [
+        "Empyrean Vex",
+        "EPIC"
+      ],
+      [
+        "Tranquility Dragon Karma",
+        "EPIC"
+      ],
+      [
+        "Special Forces Gangplank",
+        "DEFAULT"
+      ],
+      [
+        "Highland Tryndamere",
+        "DEFAULT"
+      ],
+      [
+        "Nightraven Fiora",
+        "DEFAULT"
+      ],
+      [
+        "Heartseeker Varus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1283,
+    "skins_shards": [
+      [
+        "Chosen of the Wolf Pantheon",
+        "EPIC"
+      ],
+      [
+        "Frozen Terror Nocturne",
+        "DEFAULT"
+      ],
+      [
+        "Dragonslayer Trundle",
         "EPIC"
       ],
       [
@@ -2596,15 +4849,65 @@
         "EPIC"
       ],
       [
-        "Pajama Guardian Cosplay Urgot",
+        "Battle Bear Illaoi",
         "EPIC"
       ],
       [
-        "PROJECT: Pyke",
+        "Woof and Lamb Kindred",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1284,
+    "skins_shards": [
+      [
+        "Immortal Journey Zaahen",
+        "EPIC"
+      ],
+      [
+        "Vandal Brand",
+        "DEFAULT"
+      ],
+      [
+        "Esports Fan Trundle",
+        "EPIC"
+      ],
+      [
+        "Dragonslayer Trundle",
+        "EPIC"
+      ],
+      [
+        "Armor of the Fifth Age Taric",
+        "DEFAULT"
+      ],
+      [
+        "Infernal Galio",
+        "EPIC"
+      ],
+      [
+        "Statue of Karthus",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1285,
+    "skins_shards": [
+      [
+        "Butcher Urgot",
+        "DEFAULT"
+      ],
+      [
+        "Elderwood Bard",
+        "DEFAULT"
+      ],
+      [
+        "Spirit Blossom Irelia",
         "LEGENDARY"
       ],
       [
-        "Inkshadow Aurelion Sol",
+        "Choncc Kench",
         "EPIC"
       ],
       [
@@ -2614,101 +4917,1066 @@
     ]
   },
   {
-    "id": 626,
+    "id": 1286,
     "skins_shards": [
       [
-        "Baron Von Veigar",
-        "DEFAULT"
+        "Surprise Party Fiddlesticks",
+        "LEGENDARY"
       ],
       [
-        "Lunar Emperor Thresh",
+        "Blood Moon Zed",
         "EPIC"
       ],
       [
-        "SKT T1 Nami",
+        "Grand Reckoning Sion",
         "EPIC"
       ],
       [
-        "Celestine Soraka",
+        "Tribal Ryze",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1287,
+    "skins_shards": [
+      [
+        "Arcade Riven",
+        "EPIC"
+      ],
+      [
+        "Beezcrank",
+        "EPIC"
+      ],
+      [
+        "Mr. Mundoverse",
         "DEFAULT"
       ],
       [
-        "SKT T1 Syndra",
+        "Lunar Eclipse Senna",
+        "EPIC"
+      ],
+      [
+        "DWG Jhin",
         "EPIC"
       ]
     ]
   },
   {
-    "id": 627,
+    "id": 1288,
     "skins_shards": [
       [
-        "Cafe Cuties Vladimir",
-        "EPIC"
-      ],
-      [
-        "Battle Queen Rell",
-        "EPIC"
-      ],
-      [
-        "Spirit Blossom Evelynn",
-        "EPIC"
-      ],
-      [
-        "Debonair Vi",
+        "Spellthief Lux",
         "DEFAULT"
       ],
       [
-        "Winterblessed Senna",
-        "LEGENDARY"
+        "Shan Hai Scrolls Kog'Maw",
+        "EPIC"
       ],
       [
-        "Infernal Olaf",
+        "Battlecast Kog'Maw",
+        "EPIC"
+      ],
+      [
+        "Pentakill Yorick",
+        "DEFAULT"
+      ],
+      [
+        "SKT T1 Zac",
+        "EPIC"
+      ],
+      [
+        "Snow Day Syndra",
+        "EPIC"
+      ],
+      [
+        "Heavenscale Diana",
         "EPIC"
       ]
     ]
   },
   {
-    "id": 628,
+    "id": 1289,
     "skins_shards": [
       [
-        "Dark Cosmic Lux",
+        "PsyOps Ezreal",
+        "EPIC"
+      ],
+      [
+        "Ocean Song Nidalee",
+        "EPIC"
+      ],
+      [
+        "Pajama Guardian Cosplay Urgot",
+        "EPIC"
+      ],
+      [
+        "Loch Ness Cho'Gath",
+        "DEFAULT"
+      ],
+      [
+        "Highland Tryndamere",
+        "DEFAULT"
+      ],
+      [
+        "Immortal Journey Soraka",
         "LEGENDARY"
       ],
       [
-        "DWG Nidalee",
+        "T1 Varus",
         "EPIC"
       ],
       [
-        "T1 Lee Sin",
+        "DJ Sona",
+        "ULTIMATE"
+      ]
+    ]
+  },
+  {
+    "id": 1290,
+    "skins_shards": [
+      [
+        "Spirit Blossom Cassiopeia",
         "EPIC"
+      ],
+      [
+        "Blackfrost Renekton",
+        "EPIC"
+      ],
+      [
+        "Fnatic Corki",
+        "DEFAULT"
+      ],
+      [
+        "Karthus Lightsbane",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1291,
+    "skins_shards": [
+      [
+        "Debonair Ezreal",
+        "DEFAULT"
+      ],
+      [
+        "Arcanist Shaco",
+        "EPIC"
+      ],
+      [
+        "Program Soraka",
+        "EPIC"
+      ],
+      [
+        "Astronaut Gnar",
+        "EPIC"
+      ],
+      [
+        "Primordian Briar",
+        "EPIC"
+      ],
+      [
+        "Void Fizz",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1292,
+    "skins_shards": [
+      [
+        "Heavenscale Smolder",
+        "EPIC"
+      ],
+      [
+        "Odyssey Aatrox",
+        "EPIC"
+      ],
+      [
+        "Space Groove Lux",
+        "EPIC"
+      ],
+      [
+        "Coven Lissandra",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1293,
+    "skins_shards": [
+      [
+        "Panda Pal Lux",
+        "EPIC"
+      ],
+      [
+        "Withered Rose Talon",
+        "EPIC"
+      ],
+      [
+        "Sashimi Akali",
+        "DEFAULT"
+      ],
+      [
+        "Elderwood Xayah",
+        "EPIC"
+      ],
+      [
+        "Dragonmancer Rakan",
+        "EPIC"
+      ],
+      [
+        "T1 Jinx",
+        "EPIC"
+      ],
+      [
+        "Solar Eclipse Sejuani",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1294,
+    "skins_shards": [
+      [
+        "HEARTSTEEL Live My Life K'Sante",
+        "EPIC"
+      ],
+      [
+        "Dragon Oracle Udyr",
+        "EPIC"
+      ],
+      [
+        "Empyrean Nocturne",
+        "EPIC"
+      ],
+      [
+        "PsyOps Viktor",
+        "EPIC"
+      ],
+      [
+        "Guardian of the Sands Xerath",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1295,
+    "skins_shards": [
+      [
+        "Soul Fighter Gwen",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Akali",
+        "LEGENDARY"
+      ],
+      [
+        "Porcelain Protector Ezreal",
+        "LEGENDARY"
+      ],
+      [
+        "T1 Orianna",
+        "EPIC"
+      ],
+      [
+        "Buccaneer Tristana",
+        "DEFAULT"
+      ],
+      [
+        "Winterblessed Camille",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1296,
+    "skins_shards": [
+      [
+        "Silverfang Akali",
+        "DEFAULT"
+      ],
+      [
+        "Bloodfury Renekton",
+        "DEFAULT"
+      ],
+      [
+        "Shan Hai Scrolls Neeko",
+        "EPIC"
+      ],
+      [
+        "Sakura Karma",
+        "DEFAULT"
+      ],
+      [
+        "Dryad Soraka",
+        "DEFAULT"
+      ],
+      [
+        "Crystal Rose Zyra",
+        "EPIC"
+      ],
+      [
+        "Surprise Party Fiddlesticks",
+        "LEGENDARY"
+      ],
+      [
+        "Red Riding Annie",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1297,
+    "skins_shards": [
+      [
+        "Cosmic Paladin Sion",
+        "EPIC"
+      ],
+      [
+        "Full Metal Pantheon",
+        "DEFAULT"
+      ],
+      [
+        "Dragonslayer Jarvan IV",
+        "DEFAULT"
+      ],
+      [
+        "Fright Night Veigar",
+        "LEGENDARY"
+      ],
+      [
+        "High Command Katarina",
+        "DEFAULT"
+      ],
+      [
+        "Workshop Shaco",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1298,
+    "skins_shards": [
+      [
+        "Crimson Elite Talon",
+        "DEFAULT"
+      ],
+      [
+        "Superb Villain Veigar",
+        "DEFAULT"
+      ],
+      [
+        "The Magnificent Twisted Fate",
+        "LEGENDARY"
+      ],
+      [
+        "Pentakill Sona",
+        "DEFAULT"
+      ],
+      [
+        "PROJECT: Lucian",
+        "EPIC"
+      ],
+      [
+        "Cottontail Teemo",
+        "DEFAULT"
+      ],
+      [
+        "PROJECT: Varus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1299,
+    "skins_shards": [
+      [
+        "Esports Fan Trundle",
+        "EPIC"
+      ],
+      [
+        "Dark Star Thresh",
+        "LEGENDARY"
+      ],
+      [
+        "Musketeer Twisted Fate",
+        "DEFAULT"
+      ],
+      [
+        "Shiba Yuumi",
+        "EPIC"
+      ],
+      [
+        "Mythmaker Nami",
+        "EPIC"
+      ],
+      [
+        "Immortal Journey Zeri",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1300,
+    "skins_shards": [
+      [
+        "Warden Gragas",
+        "EPIC"
+      ],
+      [
+        "Dark Star Orianna",
+        "EPIC"
+      ],
+      [
+        "PROJECT: Sylas",
+        "EPIC"
+      ],
+      [
+        "Arcade Caitlyn",
+        "EPIC"
+      ],
+      [
+        "SKT T1 Azir",
+        "DEFAULT"
+      ],
+      [
+        "Academy Ekko",
+        "DEFAULT"
+      ],
+      [
+        "Beast Hunter Tryndamere",
+        "DEFAULT"
+      ],
+      [
+        "Fright Night Trundle",
+        "EPIC"
+      ],
+      [
+        "Sherwood Forest Ashe",
+        "DEFAULT"
+      ],
+      [
+        "Dino Gnar",
+        "DEFAULT"
+      ],
+      [
+        "Infernal Mordekaiser",
+        "DEFAULT"
+      ],
+      [
+        "Star Guardian Ahri",
+        "LEGENDARY"
+      ]
+    ]
+  },
+  {
+    "id": 1301,
+    "skins_shards": [
+      [
+        "Battlecast Alpha Skarner",
+        "LEGENDARY"
+      ],
+      [
+        "Arcade Caitlyn",
+        "EPIC"
+      ],
+      [
+        "Demacia Vice Lucian",
+        "EPIC"
+      ],
+      [
+        "Firecracker Jinx",
+        "EPIC"
+      ],
+      [
+        "Dragon Trainer Tristana",
+        "LEGENDARY"
+      ],
+      [
+        "Warmonger Sion",
+        "DEFAULT"
+      ],
+      [
+        "T1 Varus",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1302,
+    "skins_shards": [
+      [
+        "Old God Mordekaiser",
+        "EPIC"
+      ],
+      [
+        "Thunder Lord Ornn",
+        "EPIC"
+      ],
+      [
+        "Secret Agent Xin Zhao",
+        "DEFAULT"
+      ],
+      [
+        "Constable Trundle",
+        "DEFAULT"
+      ],
+      [
+        "PsyOps Ezreal",
+        "EPIC"
+      ],
+      [
+        "Freljord Rammus",
+        "DEFAULT"
+      ],
+      [
+        "Battle Queen Qiyana",
+        "EPIC"
+      ],
+      [
+        "Mundo Mundo",
+        "DEFAULT"
+      ],
+      [
+        "Arcana Lucian",
+        "EPIC"
+      ],
+      [
+        "Worldbreaker Nautilus",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1303,
+    "skins_shards": [
+      [
+        "Worldbreaker Maokai",
+        "EPIC"
+      ],
+      [
+        "Esports Fan Trundle",
+        "EPIC"
+      ],
+      [
+        "Elderwood Veigar",
+        "EPIC"
+      ],
+      [
+        "Star Guardian Taliyah",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1304,
+    "skins_shards": [
+      [
+        "Space Groove Nasus",
+        "EPIC"
+      ],
+      [
+        "Jade Dragon Wukong",
+        "DEFAULT"
+      ],
+      [
+        "Lancer Paragon Blitzcrank",
+        "EPIC"
+      ],
+      [
+        "DWG Leona",
+        "EPIC"
+      ],
+      [
+        "Woad King Darius",
+        "DEFAULT"
+      ],
+      [
+        "Pentakill Kayle",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1305,
+    "skins_shards": [
+      [
+        "Broken Covenant Nocturne",
+        "EPIC"
+      ],
+      [
+        "Winterblessed Sylas",
+        "EPIC"
+      ],
+      [
+        "DRX Caitlyn",
+        "EPIC"
+      ],
+      [
+        "Petals of Spring Camille",
+        "EPIC"
+      ],
+      [
+        "Heartseeker Varus",
+        "EPIC"
+      ],
+      [
+        "Astronaut Xerath",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1306,
+    "skins_shards": [
+      [
+        "Storm Dragon Lee Sin",
+        "LEGENDARY"
+      ],
+      [
+        "Secret Agent Xin Zhao",
+        "DEFAULT"
+      ],
+      [
+        "SSW Twitch",
+        "DEFAULT"
+      ],
+      [
+        "Mercenary Katarina",
+        "DEFAULT"
+      ],
+      [
+        "Pajama Guardian Miss Fortune",
+        "EPIC"
+      ],
+      [
+        "Coven Camille",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1307,
+    "skins_shards": [
+      [
+        "Snowmerdinger",
+        "DEFAULT"
+      ],
+      [
+        "Astronaut Bard",
+        "EPIC"
+      ],
+      [
+        "Firecracker Teemo",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1308,
+    "skins_shards": [
+      [
+        "Arcana Ryze",
+        "EPIC"
+      ],
+      [
+        "Dawnbringer Riven",
+        "LEGENDARY"
+      ],
+      [
+        "Nightbringer Yuumi",
+        "EPIC"
+      ],
+      [
+        "Lunar Beast Darius",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1309,
+    "skins_shards": [
+      [
+        "Old God Ivern",
+        "EPIC"
+      ],
+      [
+        "PsyOps Sona",
+        "LEGENDARY"
+      ],
+      [
+        "Nightbringer Yuumi",
+        "EPIC"
+      ],
+      [
+        "The Mighty Jax",
+        "DEFAULT"
+      ],
+      [
+        "Masked Justice Lucian",
+        "EPIC"
+      ],
+      [
+        "Super Teemo",
+        "DEFAULT"
+      ],
+      [
+        "Workshop Shaco",
+        "DEFAULT"
+      ],
+      [
+        "K/DA FIRESTARTER Ahri",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1310,
+    "skins_shards": [
+      [
+        "Faerie Court Lux",
+        "EPIC"
+      ],
+      [
+        "PROJECT: Akali",
+        "EPIC"
+      ],
+      [
+        "Soul Fighter Pyke",
+        "EPIC"
+      ],
+      [
+        "Mundo Mundo",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1311,
+    "skins_shards": [
+      [
+        "Warring Kingdoms Katarina",
+        "DEFAULT"
       ],
       [
         "Royal Shaco",
         "DEFAULT"
       ],
       [
-        "Star Guardian Zoe",
+        "Shan Hai Scrolls Bard",
+        "EPIC"
+      ],
+      [
+        "PsyOps Vi",
+        "EPIC"
+      ],
+      [
+        "Empyrean Kayle",
         "EPIC"
       ]
     ]
   },
   {
-    "id": 629,
+    "id": 1312,
     "skins_shards": [
       [
-        "Zap'Maw",
+        "Winged Hussar Xin Zhao",
+        "DEFAULT"
+      ],
+      [
+        "Old God Ivern",
         "EPIC"
       ],
       [
-        "Redeemed Star Guardian Rakan",
+        "Space Groove Nami",
+        "EPIC"
+      ],
+      [
+        "Firefighter Tristana",
         "LEGENDARY"
       ],
       [
-        "Dark Star Yorick",
+        "Zombie Ryze",
+        "DEFAULT"
+      ],
+      [
+        "Marauder Alistar",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1313,
+    "skins_shards": [
+      [
+        "Battle Regalia Poppy",
+        "DEFAULT"
+      ],
+      [
+        "Big Bad Warwick",
+        "DEFAULT"
+      ],
+      [
+        "Odyssey Yasuo",
         "EPIC"
       ],
       [
-        "Warden Karma",
+        "Monster Tamer Lulu",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1314,
+    "skins_shards": [
+      [
+        "Dawnbringer Riven",
+        "LEGENDARY"
+      ],
+      [
+        "Armor of the Fifth Age Taric",
+        "DEFAULT"
+      ],
+      [
+        "Omega Squad Tristana",
+        "EPIC"
+      ],
+      [
+        "Super Galaxy Gnar",
+        "EPIC"
+      ],
+      [
+        "Fright Night Annie",
+        "EPIC"
+      ],
+      [
+        "Panda Annie",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1315,
+    "skins_shards": [
+      [
+        "TPA Shen",
+        "DEFAULT"
+      ],
+      [
+        "Ocean Song Soraka",
+        "EPIC"
+      ],
+      [
+        "Bear Cavalry Sejuani",
+        "EPIC"
+      ],
+      [
+        "High Noon Viktor",
+        "EPIC"
+      ],
+      [
+        "Blight Crystal Varus",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1316,
+    "skins_shards": [
+      [
+        "Snow Day Malzahar",
+        "DEFAULT"
+      ],
+      [
+        "Debonair Leona",
+        "EPIC"
+      ],
+      [
+        "Deadly Kennen",
+        "DEFAULT"
+      ],
+      [
+        "iG LeBlanc",
+        "EPIC"
+      ],
+      [
+        "PROJECT: Jhin",
+        "EPIC"
+      ],
+      [
+        "Petals of Spring Katarina",
+        "EPIC"
+      ],
+      [
+        "Dream Dragon Yasuo",
+        "LEGENDARY"
+      ],
+      [
+        "Ocean Song Seraphine",
+        "EPIC"
+      ]
+    ]
+  },
+  {
+    "id": 1317,
+    "skins_shards": [
+      [
+        "Bewitching Nidalee",
+        "DEFAULT"
+      ],
+      [
+        "Muay Thai Lee Sin",
+        "DEFAULT"
+      ],
+      [
+        "iBlitzcrank",
+        "EPIC"
+      ],
+      [
+        "Headhunter Caitlyn",
+        "DEFAULT"
+      ],
+      [
+        "Emumu",
+        "DEFAULT"
+      ],
+      [
+        "Dino Gnar",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1318,
+    "skins_shards": [
+      [
+        "Jurassic Kog'Maw",
+        "DEFAULT"
+      ],
+      [
+        "Sentinel Pyke",
+        "EPIC"
+      ],
+      [
+        "Surprise Party Vex",
+        "EPIC"
+      ],
+      [
+        "Immortal Journey Soraka",
+        "LEGENDARY"
+      ],
+      [
+        "Atlantean Syndra",
+        "DEFAULT"
+      ],
+      [
+        "Zombie Ryze",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1319,
+    "skins_shards": [
+      [
+        "Union Jack Fiddlesticks",
+        "DEFAULT"
+      ],
+      [
+        "Inkshadow Lee Sin",
+        "EPIC"
+      ],
+      [
+        "Dragon Fist Lee Sin",
+        "EPIC"
+      ],
+      [
+        "Goalkeeper Blitzcrank",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1320,
+    "skins_shards": [
+      [
+        "PROJECT: Senna",
+        "EPIC"
+      ],
+      [
+        "Withered Rose Syndra",
+        "EPIC"
+      ],
+      [
+        "Worlds 2018 Kha'Zix",
+        "EPIC"
+      ],
+      [
+        "Conqueror Alistar",
+        "DEFAULT"
+      ],
+      [
+        "Longhorn Alistar",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1321,
+    "skins_shards": [
+      [
+        "Dragonslayer Vayne",
+        "DEFAULT"
+      ],
+      [
+        "Heartseeker Orianna",
+        "EPIC"
+      ],
+      [
+        "Soul Fighter Naafiri",
+        "EPIC"
+      ],
+      [
+        "Traditional Trundle",
+        "DEFAULT"
+      ],
+      [
+        "Groovy Zilean",
+        "DEFAULT"
+      ],
+      [
+        "Zombie Nunu & Willump",
+        "EPIC"
+      ],
+      [
+        "Death Blossom Kha'Zix",
+        "DEFAULT"
+      ]
+    ]
+  },
+  {
+    "id": 1322,
+    "skins_shards": [
+      [
+        "Boom Boom Blitzcrank",
+        "DEFAULT"
+      ],
+      [
+        "Snow Day Bard",
+        "EPIC"
+      ],
+      [
+        "Dawnbringer Morgana",
+        "EPIC"
+      ],
+      [
+        "Pulsefire Lucian",
+        "EPIC"
+      ],
+      [
+        "Divine Soraka",
         "DEFAULT"
       ]
     ]
