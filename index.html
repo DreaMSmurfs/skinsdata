@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <title>Skin Vault</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -703,7 +704,9 @@ $('content').addEventListener('keydown', e => {
 });
 
 /* ---------- Load data ---------- */
-fetch('skins_shards.json')
+// The timestamp + no-store make sure the latest skins_shards.json is always
+// downloaded, never an old copy kept by the browser or GitHub's CDN.
+fetch('skins_shards.json?v=' + Date.now(), { cache: 'no-store' })
   .then(res => {
     if (!res.ok) throw new Error('file not found');
     return res.json();
