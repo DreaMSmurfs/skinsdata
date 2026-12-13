@@ -15,20 +15,22 @@
     --border: #1F2530;
     --text: #ECE9E2;
     --muted: #7C8494;
-    --muted-2: #4B5262;
+    --muted-2: #5A6274;
+    --focus: #8FB4FF;
+    --mark: rgba(255, 214, 102, 0.30);
 
     --r-default: #6B7280;
-    --r-default-bg: rgba(107,114,128,0.12);
+    --r-default-bg: rgba(107,114,128,0.14);
     --r-epic: #A374F0;
-    --r-epic-bg: rgba(163,116,240,0.12);
+    --r-epic-bg: rgba(163,116,240,0.14);
     --r-legendary: #F0A93C;
-    --r-legendary-bg: rgba(240,169,60,0.12);
+    --r-legendary-bg: rgba(240,169,60,0.14);
     --r-ultimate: #E0483F;
-    --r-ultimate-bg: rgba(224,72,63,0.12);
+    --r-ultimate-bg: rgba(224,72,63,0.14);
     --r-mythic: #E85FC7;
-    --r-mythic-bg: rgba(232,95,199,0.12);
+    --r-mythic-bg: rgba(232,95,199,0.14);
     --r-exalted: #16C7B0;
-    --r-exalted-bg: rgba(22,199,176,0.12);
+    --r-exalted-bg: rgba(22,199,176,0.14);
   }
 
   * { box-sizing: border-box; }
@@ -40,6 +42,10 @@
     font-family: 'Inter', sans-serif;
     -webkit-font-smoothing: antialiased;
   }
+
+  button { font: inherit; color: inherit; }
+
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
   .wrap {
     max-width: 920px;
@@ -53,7 +59,7 @@
     align-items: flex-end;
     flex-wrap: wrap;
     gap: 1.5rem;
-    margin-bottom: 2.5rem;
+    margin-bottom: 1.5rem;
     padding-bottom: 2rem;
     border-bottom: 1px solid var(--border);
   }
@@ -68,10 +74,7 @@
     line-height: 1.05;
   }
 
-  h1 span {
-    color: var(--muted);
-    font-weight: 500;
-  }
+  h1 span { color: var(--muted); font-weight: 500; }
 
   .totals {
     display: flex;
@@ -80,12 +83,7 @@
   }
 
   .totals div { text-align: right; }
-
-  .totals .num {
-    font-size: 1.6rem;
-    font-weight: 500;
-  }
-
+  .totals .num { font-size: 1.6rem; font-weight: 500; }
   .totals .lbl {
     font-size: 0.7rem;
     text-transform: uppercase;
@@ -93,54 +91,153 @@
     color: var(--muted);
   }
 
+  /* ---------- Toolbar (search + filters) ---------- */
+  .toolbar {
+    background: rgba(11, 14, 20, 0.94);
+    padding: 0.8rem 0 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  @media (min-width: 700px) {
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(8px);
+    }
+  }
+
   .controls {
     display: flex;
     flex-wrap: wrap;
     gap: 0.6rem;
-    margin-bottom: 2rem;
+  }
+
+  .search-box {
+    position: relative;
+    flex: 1;
+    min-width: 220px;
   }
 
   input#search {
-    flex: 1;
-    min-width: 220px;
+    width: 100%;
     background: var(--panel);
     border: 1px solid var(--border);
     color: var(--text);
-    padding: 0.65rem 0.9rem;
+    padding: 0.7rem 2.4rem 0.7rem 0.95rem;
     border-radius: 8px;
     font-family: 'Inter', sans-serif;
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     outline: none;
   }
 
   input#search::placeholder { color: var(--muted-2); }
   input#search:focus { border-color: var(--muted); }
+  input#search::-webkit-search-cancel-button { display: none; }
+
+  #clear {
+    position: absolute;
+    right: 0.35rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1.9rem;
+    height: 1.9rem;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 1.1rem;
+    line-height: 1;
+    cursor: pointer;
+    display: none;
+  }
+
+  #clear:hover { color: var(--text); background: var(--panel-hover); }
+  .has-query #clear { display: block; }
 
   .chip {
     border: 1px solid var(--border);
     background: var(--panel);
     color: var(--muted);
-    padding: 0.55rem 0.9rem;
+    padding: 0.55rem 0.8rem;
     border-radius: 8px;
     font-size: 0.78rem;
     font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
     cursor: pointer;
     user-select: none;
-    transition: border-color 0.15s, color 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
   }
 
-  .chip[data-active="true"] {
+  .chip:hover { color: var(--text); }
+  .chip .gem { width: 8px; height: 8px; }
+  .chip .n {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--muted-2);
+  }
+
+  .chip[aria-pressed="true"] {
     color: var(--text);
-    border-color: var(--muted);
+    border-color: var(--c);
+    background: var(--cbg);
   }
 
+  .chip[aria-pressed="true"] .n { color: var(--text); }
+
+  .status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-top: 0.8rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+    min-height: 1.9rem;
+  }
+
+  .status strong { color: var(--text); font-weight: 600; }
+
+  .status-actions { display: flex; gap: 0.4rem; }
+
+  .link-btn {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.76rem;
+    color: var(--muted);
+    cursor: pointer;
+  }
+
+  .link-btn:hover { color: var(--text); border-color: var(--muted); }
+
+  /* ---------- Rarity colour tokens ---------- */
+  .rarity-DEFAULT   { --c: var(--r-default);   --cbg: var(--r-default-bg); }
+  .rarity-EPIC      { --c: var(--r-epic);      --cbg: var(--r-epic-bg); }
+  .rarity-LEGENDARY { --c: var(--r-legendary); --cbg: var(--r-legendary-bg); }
+  .rarity-ULTIMATE  { --c: var(--r-ultimate);  --cbg: var(--r-ultimate-bg); }
+  .rarity-MYTHIC    { --c: var(--r-mythic);    --cbg: var(--r-mythic-bg); }
+  .rarity-EXALTED   { --c: var(--r-exalted);   --cbg: var(--r-exalted-bg); }
+
+  .gem {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    transform: rotate(45deg);
+    border-radius: 1px;
+    background: var(--c, var(--r-default));
+  }
+
+  /* ---------- Accounts ---------- */
   .account {
     background: var(--panel);
     border: 1px solid var(--border);
     border-radius: 10px;
-    margin-bottom: 0.9rem;
+    margin-bottom: 0.7rem;
     overflow: hidden;
   }
 
@@ -148,11 +245,19 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0.9rem 1.2rem;
+    gap: 0.8rem;
+    padding: 0.85rem 1.2rem;
     cursor: pointer;
   }
 
   .account-head:hover { background: var(--panel-hover); }
+
+  .account-left {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-width: 0;
+  }
 
   .account-id {
     font-family: 'JetBrains Mono', monospace;
@@ -162,22 +267,46 @@
 
   .account-id .hash { color: var(--muted-2); }
 
+  .copy {
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    border-radius: 6px;
+    padding: 0.15rem 0.5rem;
+    font-size: 0.7rem;
+    cursor: pointer;
+  }
+
+  .copy:hover { color: var(--text); border-color: var(--muted); }
+
   .account-meta {
     display: flex;
     align-items: center;
     gap: 0.9rem;
   }
 
+  .preview {
+    display: flex;
+    gap: 0.6rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+
+  .preview span { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .preview .gem { width: 7px; height: 7px; }
+
   .count-pill {
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.75rem;
     color: var(--muted);
+    white-space: nowrap;
   }
 
   .chevron {
     color: var(--muted);
-    transition: transform 0.2s;
     font-size: 0.7rem;
+    transition: transform 0.2s;
   }
 
   .account.open .chevron { transform: rotate(90deg); }
@@ -194,20 +323,14 @@
     display: flex;
     align-items: center;
     gap: 0.7rem;
-    padding: 0.5rem 0.2rem;
+    padding: 0.5rem 0.6rem;
+    margin: 0 -0.6rem;
     border-bottom: 1px solid var(--border);
+    border-radius: 6px;
     font-size: 0.88rem;
   }
 
   .skin-row:last-child { border-bottom: none; }
-
-  .gem {
-    width: 9px;
-    height: 9px;
-    flex-shrink: 0;
-    transform: rotate(45deg);
-    border-radius: 1px;
-  }
 
   .skin-name { flex: 1; }
 
@@ -218,25 +341,26 @@
     letter-spacing: 0.05em;
     padding: 0.2rem 0.5rem;
     border-radius: 5px;
+    background: var(--cbg);
+    color: var(--c);
   }
 
-  .rarity-DEFAULT .gem { background: var(--r-default); }
-  .rarity-DEFAULT .rarity-tag { background: var(--r-default-bg); color: var(--r-default); }
+  /* Highlight the skin(s) that match the search / filters */
+  .skin-row.match {
+    background: var(--cbg);
+    box-shadow: inset 3px 0 0 var(--c);
+    border-bottom-color: transparent;
+  }
 
-  .rarity-EPIC .gem { background: var(--r-epic); }
-  .rarity-EPIC .rarity-tag { background: var(--r-epic-bg); color: var(--r-epic); }
+  .skin-row.match .skin-name { font-weight: 600; }
+  .skin-row.dim { opacity: 0.5; }
 
-  .rarity-LEGENDARY .gem { background: var(--r-legendary); }
-  .rarity-LEGENDARY .rarity-tag { background: var(--r-legendary-bg); color: var(--r-legendary); }
-
-  .rarity-ULTIMATE .gem { background: var(--r-ultimate); }
-  .rarity-ULTIMATE .rarity-tag { background: var(--r-ultimate-bg); color: var(--r-ultimate); }
-
-  .rarity-MYTHIC .gem { background: var(--r-mythic); }
-  .rarity-MYTHIC .rarity-tag { background: var(--r-mythic-bg); color: var(--r-mythic); }
-
-  .rarity-EXALTED .gem { background: var(--r-exalted); }
-  .rarity-EXALTED .rarity-tag { background: var(--r-exalted-bg); color: var(--r-exalted); }
+  mark {
+    background: var(--mark);
+    color: inherit;
+    border-radius: 3px;
+    padding: 0 2px;
+  }
 
   .empty, .error {
     text-align: center;
@@ -245,6 +369,8 @@
     font-size: 0.9rem;
     line-height: 1.6;
   }
+
+  .empty .link-btn { margin-top: 0.8rem; }
 
   .error code {
     background: var(--panel);
@@ -258,6 +384,15 @@
     text-align: center;
     font-size: 0.75rem;
     color: var(--muted-2);
+  }
+
+  @media (max-width: 560px) {
+    .preview { display: none; }
+    h1 { font-size: 2rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
   }
 </style>
 </head>
@@ -278,14 +413,28 @@
     </div>
   </header>
 
-  <div class="controls">
-    <input id="search" type="text" placeholder="Search a skin or an account..." />
-    <div class="chip" data-rarity="LEGENDARY">Legendary</div>
-    <div class="chip" data-rarity="EPIC">Epic</div>
-    <div class="chip" data-rarity="MYTHIC">Mythic</div>
-    <div class="chip" data-rarity="ULTIMATE">Ultimate</div>
-    <div class="chip" data-rarity="EXALTED">Exalted</div>
-    <div class="chip" data-rarity="DEFAULT">Default</div>
+  <div class="toolbar">
+    <div class="controls">
+      <div class="search-box" id="search-box">
+        <input id="search" type="search" autocomplete="off" spellcheck="false"
+               placeholder="Search a skin or an account  (press / to focus)"
+               aria-label="Search a skin or an account" />
+        <button id="clear" type="button" aria-label="Clear search">&times;</button>
+      </div>
+      <button class="chip rarity-LEGENDARY" data-rarity="LEGENDARY" aria-pressed="false"><span class="gem"></span>Legendary <span class="n"></span></button>
+      <button class="chip rarity-EPIC" data-rarity="EPIC" aria-pressed="false"><span class="gem"></span>Epic <span class="n"></span></button>
+      <button class="chip rarity-MYTHIC" data-rarity="MYTHIC" aria-pressed="false"><span class="gem"></span>Mythic <span class="n"></span></button>
+      <button class="chip rarity-ULTIMATE" data-rarity="ULTIMATE" aria-pressed="false"><span class="gem"></span>Ultimate <span class="n"></span></button>
+      <button class="chip rarity-EXALTED" data-rarity="EXALTED" aria-pressed="false"><span class="gem"></span>Exalted <span class="n"></span></button>
+      <button class="chip rarity-DEFAULT" data-rarity="DEFAULT" aria-pressed="false"><span class="gem"></span>Default <span class="n"></span></button>
+    </div>
+    <div class="status">
+      <div id="summary" aria-live="polite"></div>
+      <div class="status-actions">
+        <button class="link-btn" id="expand-all" type="button">Expand all</button>
+        <button class="link-btn" id="collapse-all" type="button">Collapse all</button>
+      </div>
+    </div>
   </div>
 
   <div id="content"></div>
@@ -295,62 +444,25 @@
 
 <script>
 const RARITY_ORDER = ["EXALTED", "MYTHIC", "ULTIMATE", "LEGENDARY", "EPIC", "DEFAULT"];
-let activeRarities = new Set();
-let allData = [];
+const RARITY_LABEL = {
+  EXALTED: "Exalted", MYTHIC: "Mythic", ULTIMATE: "Ultimate",
+  LEGENDARY: "Legendary", EPIC: "Epic", DEFAULT: "Default"
+};
+
+const state = {
+  query: "",
+  rarities: new Set(),
+  forced: new Map()   // account id -> true (open) / false (closed), set by manual clicks
+};
+
+let accounts = [];
+
+const $ = id => document.getElementById(id);
+const rarityOf = r => String(r || "DEFAULT").toUpperCase();
 
 function rarityRank(r) {
-  const i = RARITY_ORDER.indexOf((r || "DEFAULT").toUpperCase());
+  const i = RARITY_ORDER.indexOf(r);
   return i === -1 ? RARITY_ORDER.length : i;
-}
-
-function render() {
-  const content = document.getElementById('content');
-  const query = document.getElementById('search').value.trim().toLowerCase();
-
-  let totalSkins = 0;
-  let html = '';
-
-  allData.forEach(account => {
-    const idMatch = String(account.id).toLowerCase().includes(query);
-
-    let skins = account.skins_shards.filter(([name, rarity]) => {
-      const r = (rarity || "DEFAULT").toUpperCase();
-      if (activeRarities.size > 0 && !activeRarities.has(r)) return false;
-      if (!query) return true;
-      return idMatch || name.toLowerCase().includes(query);
-    });
-
-    skins.sort((a, b) => rarityRank(a[1]) - rarityRank(b[1]) || a[0].localeCompare(b[0]));
-
-    if (skins.length === 0) return;
-
-    totalSkins += skins.length;
-
-    const rows = skins.map(([name, rarity]) => {
-      const r = (rarity || "DEFAULT").toUpperCase();
-      return `<div class="skin-row rarity-${r}">
-        <span class="gem"></span>
-        <span class="skin-name">${escapeHtml(name)}</span>
-        <span class="rarity-tag">${r}</span>
-      </div>`;
-    }).join('');
-
-    html += `<div class="account open">
-      <div class="account-head" onclick="this.parentElement.classList.toggle('open')">
-        <span class="account-id"><span class="hash">#</span>${escapeHtml(String(account.id))}</span>
-        <div class="account-meta">
-          <span class="count-pill">${skins.length} skin${skins.length > 1 ? 's' : ''}</span>
-          <span class="chevron">&#9656;</span>
-        </div>
-      </div>
-      <div class="skins">${rows}</div>
-    </div>`;
-  });
-
-  document.getElementById('total-skins').textContent = totalSkins;
-  document.getElementById('total-accounts').textContent = allData.length;
-
-  content.innerHTML = html || '<div class="empty">No skin matches your search.</div>';
 }
 
 function escapeHtml(str) {
@@ -359,33 +471,272 @@ function escapeHtml(str) {
   return d.innerHTML;
 }
 
-document.getElementById('search').addEventListener('input', render);
+// Escapes the text and wraps every occurrence of the query in <mark>
+function highlight(text, q) {
+  if (!q) return escapeHtml(text);
+  const lower = text.toLowerCase();
+  let out = "", pos = 0, i;
+  while ((i = lower.indexOf(q, pos)) !== -1) {
+    out += escapeHtml(text.slice(pos, i)) +
+           "<mark>" + escapeHtml(text.slice(i, i + q.length)) + "</mark>";
+    pos = i + q.length;
+  }
+  return out + escapeHtml(text.slice(pos));
+}
+
+function plural(n, word) {
+  return n + " " + word + (n === 1 ? "" : "s");
+}
+
+function render() {
+  const q = state.query.trim().toLowerCase();
+  const rs = state.rarities;
+  const filtering = q !== "" || rs.size > 0;
+  const autoOpen = q !== "";
+
+  let shownSkins = 0;
+  const cards = [];
+
+  for (const acc of accounts) {
+    const idMatch = q !== "" && acc.id.toLowerCase().includes(q);
+    let matches = 0;
+
+    // Every skin of the account is kept; we only flag which ones match.
+    const rows = acc.skins.map(s => {
+      const rarityOK = rs.size === 0 || rs.has(s.rarity);
+      const nameOK = q === "" || s.lname.includes(q);
+      const match = rarityOK && (nameOK || idMatch);
+      if (match) matches++;
+      return { s, match, nameHit: q !== "" && nameOK };
+    });
+
+    if (matches === 0) continue;
+    shownSkins += matches;
+
+    rows.sort((a, b) =>
+      (filtering ? (b.match - a.match) : 0) ||
+      rarityRank(a.s.rarity) - rarityRank(b.s.rarity) ||
+      a.s.name.localeCompare(b.s.name)
+    );
+
+    const open = state.forced.has(acc.id) ? state.forced.get(acc.id) : autoOpen;
+
+    const rowsHtml = rows.map(({ s, match, nameHit }) => {
+      const cls = "skin-row rarity-" + s.rarity +
+                  (filtering && match ? " match" : "") +
+                  (filtering && !match ? " dim" : "");
+      return `<div class="${cls}">
+        <span class="gem"></span>
+        <span class="skin-name">${nameHit ? highlight(s.name, q) : escapeHtml(s.name)}</span>
+        <span class="rarity-tag">${s.rarity}</span>
+      </div>`;
+    }).join("");
+
+    const preview = RARITY_ORDER
+      .filter(r => r !== "DEFAULT" && acc.counts[r])
+      .map(r => `<span class="rarity-${r}" title="${RARITY_LABEL[r]}"><span class="gem"></span>${acc.counts[r]}</span>`)
+      .join("");
+
+    const pill = filtering
+      ? `${matches} of ${plural(acc.skins.length, "skin")}`
+      : plural(acc.skins.length, "skin");
+
+    const idHtml = idMatch ? highlight(acc.id, q) : escapeHtml(acc.id);
+
+    cards.push({
+      matches,
+      html: `<div class="account${open ? " open" : ""}" data-id="${escapeHtml(acc.id)}">
+        <div class="account-head" role="button" tabindex="0" aria-expanded="${open}">
+          <div class="account-left">
+            <span class="account-id"><span class="hash">#</span>${idHtml}</span>
+            <button class="copy" type="button" data-copy="${escapeHtml(acc.id)}" aria-label="Copy account ${escapeHtml(acc.id)}">Copy</button>
+          </div>
+          <div class="account-meta">
+            <span class="preview">${preview}</span>
+            <span class="count-pill">${pill}</span>
+            <span class="chevron">&#9656;</span>
+          </div>
+        </div>
+        <div class="skins">${rowsHtml}</div>
+      </div>`
+    });
+  }
+
+  // Accounts with the most matches come first when filtering (stable sort)
+  if (filtering) cards.sort((a, b) => b.matches - a.matches);
+
+  $('total-skins').textContent = filtering ? shownSkins : accounts.reduce((n, a) => n + a.skins.length, 0);
+  $('total-accounts').textContent = cards.length;
+
+  $('content').innerHTML = cards.length
+    ? cards.map(c => c.html).join("")
+    : `<div class="empty">
+         No skin or account matches your search.<br>
+         Try a shorter name, or remove a rarity filter.<br>
+         <button class="link-btn" type="button" data-action="reset">Clear search and filters</button>
+       </div>`;
+
+  renderSummary(q, cards.length, shownSkins);
+  $('search-box').classList.toggle('has-query', state.query !== "");
+}
+
+function renderSummary(q, nAccounts, nSkins) {
+  const el = $('summary');
+  const rs = [...state.rarities].sort((a, b) => rarityRank(a) - rarityRank(b))
+                                .map(r => RARITY_LABEL[r] || r);
+  if (!q && rs.length === 0) {
+    el.innerHTML = `<strong>${accounts.length}</strong> accounts, <strong>${$('total-skins').textContent}</strong> skins. Click an account to see its skins.`;
+    return;
+  }
+  const what = [];
+  if (q) what.push(`“${escapeHtml(state.query.trim())}”`);
+  if (rs.length) what.push(rs.join(" or ") + " skins");
+  el.innerHTML = `<strong>${plural(nAccounts, "account")}</strong> with ${what.join(" in ")}.` +
+    (nAccounts ? " Matching skins are highlighted." : "");
+}
+
+function syncUrl() {
+  try {
+    const url = new URL(location.href);
+    if (state.query.trim()) url.searchParams.set('q', state.query.trim());
+    else url.searchParams.delete('q');
+    history.replaceState(null, "", url);
+  } catch (e) { /* not critical */ }
+}
+
+function setQuery(value) {
+  state.query = value;
+  state.forced.clear();   // let search auto-open matching accounts again
+  syncUrl();
+  render();
+}
+
+function resetAll() {
+  $('search').value = "";
+  state.rarities.clear();
+  document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', 'false'));
+  setQuery("");
+}
+
+function setAllOpen(open) {
+  document.querySelectorAll('#content .account').forEach(el => state.forced.set(el.dataset.id, open));
+  render();
+}
+
+function toggleAccount(el) {
+  const open = !el.classList.contains('open');
+  el.classList.toggle('open', open);
+  el.querySelector('.account-head').setAttribute('aria-expanded', open);
+  state.forced.set(el.dataset.id, open);
+}
+
+async function copyText(text, btn) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (e) {
+    const t = document.createElement('textarea');
+    t.value = text;
+    document.body.appendChild(t);
+    t.select();
+    try { document.execCommand('copy'); } catch (_) {}
+    t.remove();
+  }
+  const old = btn.textContent;
+  btn.textContent = "Copied";
+  setTimeout(() => { btn.textContent = old; }, 1200);
+}
+
+/* ---------- Events ---------- */
+$('search').addEventListener('input', e => setQuery(e.target.value));
+
+$('clear').addEventListener('click', () => {
+  $('search').value = "";
+  setQuery("");
+  $('search').focus();
+});
+
+document.addEventListener('keydown', e => {
+  const typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+  if (e.key === '/' && !typing) {
+    e.preventDefault();
+    $('search').focus();
+  } else if (e.key === 'Escape' && document.activeElement === $('search')) {
+    $('search').value = "";
+    setQuery("");
+  }
+});
 
 document.querySelectorAll('.chip').forEach(chip => {
   chip.addEventListener('click', () => {
     const r = chip.dataset.rarity;
-    if (activeRarities.has(r)) {
-      activeRarities.delete(r);
-      chip.dataset.active = "false";
-    } else {
-      activeRarities.add(r);
-      chip.dataset.active = "true";
-    }
+    const on = !state.rarities.has(r);
+    on ? state.rarities.add(r) : state.rarities.delete(r);
+    chip.setAttribute('aria-pressed', on);
+    state.forced.clear();
     render();
   });
 });
 
+$('expand-all').addEventListener('click', () => setAllOpen(true));
+$('collapse-all').addEventListener('click', () => setAllOpen(false));
+
+$('content').addEventListener('click', e => {
+  const copyBtn = e.target.closest('.copy');
+  if (copyBtn) {
+    e.stopPropagation();
+    copyText(copyBtn.dataset.copy, copyBtn);
+    return;
+  }
+  if (e.target.closest('[data-action="reset"]')) {
+    resetAll();
+    return;
+  }
+  const head = e.target.closest('.account-head');
+  if (head) toggleAccount(head.parentElement);
+});
+
+$('content').addEventListener('keydown', e => {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('account-head')) {
+    e.preventDefault();
+    toggleAccount(e.target.parentElement);
+  }
+});
+
+/* ---------- Load data ---------- */
 fetch('skins_shards.json')
   .then(res => {
-    if (!res.ok) throw new Error('fichier introuvable');
+    if (!res.ok) throw new Error('file not found');
     return res.json();
   })
   .then(data => {
-    allData = data;
+    accounts = data.map(a => {
+      const skins = (a.skins_shards || []).map(([name, rarity]) => ({
+        name: String(name),
+        lname: String(name).toLowerCase(),
+        rarity: rarityOf(rarity)
+      }));
+      const counts = {};
+      skins.forEach(s => { counts[s.rarity] = (counts[s.rarity] || 0) + 1; });
+      return { id: String(a.id), skins, counts };
+    });
+
+    // Show how many skins exist per rarity on each chip
+    document.querySelectorAll('.chip').forEach(chip => {
+      const r = chip.dataset.rarity;
+      chip.querySelector('.n').textContent =
+        accounts.reduce((n, a) => n + (a.counts[r] || 0), 0);
+    });
+
+    // Support shareable links like ?q=ahri
+    const initial = new URLSearchParams(location.search).get('q');
+    if (initial) $('search').value = initial;
+    state.query = initial || "";
+
     render();
   })
   .catch(() => {
-    document.getElementById('content').innerHTML = `
+    $('summary').textContent = "";
+    $('content').innerHTML = `
       <div class="error">
         Couldn't load <code>skins_shards.json</code>.<br>
         Make sure this file sits in the same folder as <code>index.html</code>,
