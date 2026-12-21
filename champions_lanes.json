@@ -1,0 +1,576 @@
+{
+ "Aatrox": [
+  "Top"
+ ],
+ "Ahri": [
+  "Mid"
+ ],
+ "Akali": [
+  "Mid",
+  "Top"
+ ],
+ "Akshan": [
+  "Mid"
+ ],
+ "Alistar": [
+  "Support"
+ ],
+ "Ambessa": [
+  "Top"
+ ],
+ "Amumu": [
+  "Jungle",
+  "Support"
+ ],
+ "Anivia": [
+  "Mid"
+ ],
+ "Annie": [
+  "Mid",
+  "Support"
+ ],
+ "Aphelios": [
+  "Bottom"
+ ],
+ "Ashe": [
+  "Bottom",
+  "Support"
+ ],
+ "Aurelion Sol": [
+  "Mid"
+ ],
+ "Aurora": [
+  "Mid",
+  "Top"
+ ],
+ "Azir": [
+  "Mid"
+ ],
+ "Bard": [
+  "Support"
+ ],
+ "Bel'Veth": [
+  "Jungle"
+ ],
+ "Blitzcrank": [
+  "Support"
+ ],
+ "Brand": [
+  "Support",
+  "Mid",
+  "Jungle"
+ ],
+ "Braum": [
+  "Support"
+ ],
+ "Briar": [
+  "Jungle"
+ ],
+ "Caitlyn": [
+  "Bottom"
+ ],
+ "Camille": [
+  "Top"
+ ],
+ "Cassiopeia": [
+  "Mid"
+ ],
+ "Cho'Gath": [
+  "Top"
+ ],
+ "Corki": [
+  "Mid"
+ ],
+ "Darius": [
+  "Top"
+ ],
+ "Diana": [
+  "Jungle",
+  "Mid"
+ ],
+ "Dr. Mundo": [
+  "Top",
+  "Jungle"
+ ],
+ "Draven": [
+  "Bottom"
+ ],
+ "Ekko": [
+  "Jungle",
+  "Mid"
+ ],
+ "Elise": [
+  "Jungle"
+ ],
+ "Evelynn": [
+  "Jungle"
+ ],
+ "Ezreal": [
+  "Bottom"
+ ],
+ "Fiddlesticks": [
+  "Jungle"
+ ],
+ "Fiora": [
+  "Top"
+ ],
+ "Fizz": [
+  "Mid"
+ ],
+ "Galio": [
+  "Mid",
+  "Support"
+ ],
+ "Gangplank": [
+  "Top"
+ ],
+ "Garen": [
+  "Top"
+ ],
+ "Gnar": [
+  "Top"
+ ],
+ "Gragas": [
+  "Jungle",
+  "Top"
+ ],
+ "Graves": [
+  "Jungle"
+ ],
+ "Gwen": [
+  "Top"
+ ],
+ "Hecarim": [
+  "Jungle"
+ ],
+ "Heimerdinger": [
+  "Mid",
+  "Top"
+ ],
+ "Hwei": [
+  "Mid"
+ ],
+ "Illaoi": [
+  "Top"
+ ],
+ "Irelia": [
+  "Top",
+  "Mid"
+ ],
+ "Ivern": [
+  "Jungle"
+ ],
+ "Janna": [
+  "Support"
+ ],
+ "Jarvan IV": [
+  "Jungle"
+ ],
+ "Jax": [
+  "Top",
+  "Jungle"
+ ],
+ "Jayce": [
+  "Top",
+  "Mid"
+ ],
+ "Jhin": [
+  "Bottom"
+ ],
+ "Jinx": [
+  "Bottom"
+ ],
+ "K'Sante": [
+  "Top"
+ ],
+ "Kai'Sa": [
+  "Bottom"
+ ],
+ "Kalista": [
+  "Bottom"
+ ],
+ "Karma": [
+  "Support",
+  "Mid"
+ ],
+ "Karthus": [
+  "Jungle",
+  "Mid"
+ ],
+ "Kassadin": [
+  "Mid"
+ ],
+ "Katarina": [
+  "Mid"
+ ],
+ "Kayle": [
+  "Top",
+  "Mid"
+ ],
+ "Kayn": [
+  "Jungle"
+ ],
+ "Kennen": [
+  "Top"
+ ],
+ "Kha'Zix": [
+  "Jungle"
+ ],
+ "Kindred": [
+  "Jungle"
+ ],
+ "Kled": [
+  "Top"
+ ],
+ "Kog'Maw": [
+  "Bottom"
+ ],
+ "LeBlanc": [
+  "Mid"
+ ],
+ "Lee Sin": [
+  "Jungle"
+ ],
+ "Leona": [
+  "Support"
+ ],
+ "Lillia": [
+  "Jungle"
+ ],
+ "Lissandra": [
+  "Mid"
+ ],
+ "Lucian": [
+  "Bottom",
+  "Mid"
+ ],
+ "Lulu": [
+  "Support"
+ ],
+ "Lux": [
+  "Support",
+  "Mid"
+ ],
+ "Malphite": [
+  "Top",
+  "Support"
+ ],
+ "Malzahar": [
+  "Mid"
+ ],
+ "Maokai": [
+  "Support",
+  "Top"
+ ],
+ "Master Yi": [
+  "Jungle"
+ ],
+ "Mel": [
+  "Mid",
+  "Support"
+ ],
+ "Milio": [
+  "Support"
+ ],
+ "Miss Fortune": [
+  "Bottom"
+ ],
+ "Mordekaiser": [
+  "Top"
+ ],
+ "Morgana": [
+  "Support",
+  "Mid"
+ ],
+ "Naafiri": [
+  "Mid"
+ ],
+ "Nami": [
+  "Support"
+ ],
+ "Nasus": [
+  "Top"
+ ],
+ "Nautilus": [
+  "Support"
+ ],
+ "Neeko": [
+  "Mid",
+  "Support"
+ ],
+ "Nidalee": [
+  "Jungle"
+ ],
+ "Nilah": [
+  "Bottom"
+ ],
+ "Nocturne": [
+  "Jungle"
+ ],
+ "Nunu & Willump": [
+  "Jungle"
+ ],
+ "Olaf": [
+  "Top",
+  "Jungle"
+ ],
+ "Orianna": [
+  "Mid"
+ ],
+ "Ornn": [
+  "Top"
+ ],
+ "Pantheon": [
+  "Support",
+  "Top"
+ ],
+ "Poppy": [
+  "Top",
+  "Support"
+ ],
+ "Pyke": [
+  "Support"
+ ],
+ "Qiyana": [
+  "Mid",
+  "Jungle"
+ ],
+ "Quinn": [
+  "Top"
+ ],
+ "Rakan": [
+  "Support"
+ ],
+ "Rammus": [
+  "Jungle"
+ ],
+ "Rek'Sai": [
+  "Jungle"
+ ],
+ "Rell": [
+  "Support"
+ ],
+ "Renata Glasc": [
+  "Support"
+ ],
+ "Renekton": [
+  "Top"
+ ],
+ "Rengar": [
+  "Jungle",
+  "Top"
+ ],
+ "Riven": [
+  "Top"
+ ],
+ "Rumble": [
+  "Top",
+  "Mid"
+ ],
+ "Ryze": [
+  "Mid",
+  "Top"
+ ],
+ "Samira": [
+  "Bottom"
+ ],
+ "Sejuani": [
+  "Jungle"
+ ],
+ "Senna": [
+  "Support",
+  "Bottom"
+ ],
+ "Seraphine": [
+  "Support",
+  "Bottom"
+ ],
+ "Sett": [
+  "Top",
+  "Support"
+ ],
+ "Shaco": [
+  "Jungle",
+  "Support"
+ ],
+ "Shen": [
+  "Top",
+  "Support"
+ ],
+ "Shyvana": [
+  "Jungle"
+ ],
+ "Singed": [
+  "Top"
+ ],
+ "Sion": [
+  "Top"
+ ],
+ "Sivir": [
+  "Bottom"
+ ],
+ "Skarner": [
+  "Jungle"
+ ],
+ "Smolder": [
+  "Bottom"
+ ],
+ "Sona": [
+  "Support"
+ ],
+ "Soraka": [
+  "Support"
+ ],
+ "Swain": [
+  "Support",
+  "Mid"
+ ],
+ "Sylas": [
+  "Mid"
+ ],
+ "Syndra": [
+  "Mid"
+ ],
+ "Tahm Kench": [
+  "Support",
+  "Top"
+ ],
+ "Taliyah": [
+  "Jungle",
+  "Mid"
+ ],
+ "Talon": [
+  "Mid",
+  "Jungle"
+ ],
+ "Taric": [
+  "Support"
+ ],
+ "Teemo": [
+  "Top"
+ ],
+ "Thresh": [
+  "Support"
+ ],
+ "Tristana": [
+  "Bottom",
+  "Mid"
+ ],
+ "Trundle": [
+  "Jungle",
+  "Top"
+ ],
+ "Tryndamere": [
+  "Top"
+ ],
+ "Twisted Fate": [
+  "Mid"
+ ],
+ "Twitch": [
+  "Bottom"
+ ],
+ "Udyr": [
+  "Jungle",
+  "Top"
+ ],
+ "Urgot": [
+  "Top"
+ ],
+ "Varus": [
+  "Bottom",
+  "Mid"
+ ],
+ "Vayne": [
+  "Bottom",
+  "Top"
+ ],
+ "Veigar": [
+  "Mid"
+ ],
+ "Vel'Koz": [
+  "Support",
+  "Mid"
+ ],
+ "Vex": [
+  "Mid"
+ ],
+ "Vi": [
+  "Jungle"
+ ],
+ "Viego": [
+  "Jungle"
+ ],
+ "Viktor": [
+  "Mid"
+ ],
+ "Vladimir": [
+  "Mid",
+  "Top"
+ ],
+ "Volibear": [
+  "Top",
+  "Jungle"
+ ],
+ "Warwick": [
+  "Jungle",
+  "Top"
+ ],
+ "Wukong": [
+  "Jungle",
+  "Top"
+ ],
+ "Xayah": [
+  "Bottom"
+ ],
+ "Xerath": [
+  "Support",
+  "Mid"
+ ],
+ "Xin Zhao": [
+  "Jungle"
+ ],
+ "Yasuo": [
+  "Mid",
+  "Bottom"
+ ],
+ "Yone": [
+  "Mid",
+  "Top"
+ ],
+ "Yorick": [
+  "Top"
+ ],
+ "Yunara": [
+  "Bottom"
+ ],
+ "Yuumi": [
+  "Support"
+ ],
+ "Zaahen": [
+  "Top",
+  "Jungle"
+ ],
+ "Zac": [
+  "Jungle"
+ ],
+ "Zed": [
+  "Mid"
+ ],
+ "Zeri": [
+  "Bottom"
+ ],
+ "Ziggs": [
+  "Mid",
+  "Bottom"
+ ],
+ "Zilean": [
+  "Support",
+  "Mid"
+ ],
+ "Zoe": [
+  "Mid"
+ ],
+ "Zyra": [
+  "Support"
+ ]
+}
