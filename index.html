@@ -94,6 +94,71 @@
     color: var(--muted);
   }
 
+
+  /* ---------- Discord banner ---------- */
+  .discord {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.2rem;
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+    color: #fff;
+    background: linear-gradient(120deg, #5865F2 0%, #4752C4 100%);
+    box-shadow: 0 6px 24px rgba(88, 101, 242, 0.25);
+  }
+
+  .discord .d-logo { width: 38px; height: 38px; flex-shrink: 0; fill: #fff; }
+  .discord .d-text { flex: 1; min-width: 200px; }
+  .discord .d-title { font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1.15rem; letter-spacing: 0.02em; }
+  .discord .d-sub { font-size: 0.88rem; opacity: 0.92; margin-top: 0.15rem; }
+  .discord .d-sub strong { font-family: 'JetBrains Mono', monospace; font-weight: 500; }
+  .discord .d-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+  .d-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 0.95rem;
+    border-radius: 8px;
+    border: 1px solid #fff;
+    background: #fff;
+    color: #4752C4;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .d-btn:hover { background: #EEF0FF; }
+  .d-btn.ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,0.6); }
+  .d-btn.ghost:hover { background: rgba(255,255,255,0.14); }
+  .discord :focus-visible, .d-fab:focus-visible { outline-color: #fff; }
+
+  /* Floating button, shown once the banner has scrolled out of view */
+  .d-fab {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 20;
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1rem;
+    border-radius: 999px;
+    background: #5865F2;
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .d-fab.show { display: inline-flex; }
+  .d-fab:hover { background: #4752C4; }
+  .d-fab svg { width: 18px; height: 18px; fill: #fff; }
+
   /* ---------- Toolbar (search + filters) ---------- */
   .toolbar {
     background: rgba(11, 14, 20, 0.94);
@@ -458,6 +523,19 @@
     </div>
   </header>
 
+  <aside class="discord" id="discord" hidden>
+    <svg class="d-logo" viewBox="0 0 24 24" role="img" aria-label="Discord"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+    <div class="d-text">
+      <div class="d-title" id="d-title"></div>
+      <div class="d-sub">Discord: <strong id="d-name"></strong></div>
+    </div>
+    <div class="d-actions">
+      <button class="d-btn ghost" id="d-copy" type="button">Copy username</button>
+      <a class="d-btn" id="d-add" target="_blank" rel="noopener noreferrer" hidden>Add me</a>
+      <a class="d-btn ghost" id="d-invite" target="_blank" rel="noopener noreferrer" hidden>Join my server</a>
+    </div>
+  </aside>
+
   <div class="toolbar">
     <div class="controls">
       <div class="search-box" id="search-box">
@@ -510,7 +588,24 @@
   <footer>Generated from skins_shards.json</footer>
 </div>
 
+<a class="d-fab" id="d-fab" href="#" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span id="d-fab-label">Discord</span></a>
+
 <script>
+// ============================================================
+//  YOUR DISCORD  (edit the 3 lines below, leave "" for what you don't use)
+//  username : your Discord username, shown on the site (e.g. "dreamsmurfs")
+//  userId   : your numeric user ID. It makes the "Add me" button open your profile.
+//             Discord > Settings > Advanced > turn on Developer Mode, then
+//             right-click your name > Copy User ID.
+//  invite   : optional link to your Discord server (e.g. "https://discord.gg/abc123")
+// ============================================================
+const DISCORD = {
+  username: "YOUR_DISCORD_USERNAME",
+  userId: "",
+  invite: "",
+  title: "Interested in an account? Add me on Discord"
+};
+
 const RARITY_ORDER = ["EXALTED", "MYTHIC", "ULTIMATE", "LEGENDARY", "EPIC", "DEFAULT"];
 const RARITY_LABEL = {
   EXALTED: "Exalted", MYTHIC: "Mythic", ULTIMATE: "Ultimate",
@@ -927,6 +1022,40 @@ $('content').addEventListener('keydown', e => {
     toggleAccount(e.target.parentElement);
   }
 });
+
+
+/* ---------- Discord banner ---------- */
+function setupDiscord() {
+  const d = DISCORD;
+  if (!d.username && !d.userId && !d.invite) return;
+
+  const profile = d.userId ? "https://discord.com/users/" + encodeURIComponent(d.userId) : "";
+  $('d-title').textContent = d.title;
+  $('d-name').textContent = d.username || "";
+  $('d-name').parentElement.hidden = !d.username;
+  $('d-copy').hidden = !d.username;
+  if (profile) { $('d-add').href = profile; $('d-add').hidden = false; }
+  if (d.invite) { $('d-invite').href = d.invite; $('d-invite').hidden = false; }
+  $('discord').hidden = false;
+
+  $('d-copy').addEventListener('click', () => copyText(d.username, $('d-copy')));
+
+  // Floating button, only visible once the banner is scrolled out of view
+  const fab = $('d-fab');
+  const fabHref = profile || d.invite;
+  if (fabHref) fab.href = fabHref;
+  else fab.addEventListener('click', e => { e.preventDefault(); copyText(d.username, $('d-fab-label')); });
+  $('d-fab-label').textContent = profile ? "Add me on Discord" : (d.invite ? "Join my Discord" : "Discord: " + d.username);
+  fab.hidden = false;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      fab.classList.toggle('show', !entry.isIntersecting);
+    }).observe($('discord'));
+  } else {
+    fab.classList.add('show');
+  }
+}
+setupDiscord();
 
 /* ---------- Load data ---------- */
 // The timestamp + no-store make sure the latest files are always downloaded,
