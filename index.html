@@ -95,6 +95,25 @@
   }
 
 
+
+  /* ---------- Last update notice ---------- */
+  .updated {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.9rem;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--panel);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  .updated strong { color: var(--text); font-weight: 600; }
+  .updated .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted-2); flex-shrink: 0; }
+  .updated.recent .dot { background: #3DD68C; box-shadow: 0 0 0 3px rgba(61, 214, 140, 0.18); }
+
   /* ---------- Discord banner ---------- */
   .discord {
     display: flex;
@@ -523,6 +542,11 @@
     </div>
   </header>
 
+  <div class="updated" id="updated" hidden>
+    <span class="dot"></span>
+    <span id="updated-text"></span>
+  </div>
+
   <aside class="discord" id="discord" hidden>
     <svg class="d-logo" viewBox="0 0 24 24" role="img" aria-label="Discord"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
     <div class="d-text">
@@ -591,6 +615,9 @@
 <a class="d-fab" id="d-fab" href="#" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span id="d-fab-label">Discord</span></a>
 
 <script>
+// GitHub repository used to read when skins_shards.json was last changed
+const GITHUB_REPO = "DreaMSmurfs/skinsdata";
+
 // ============================================================
 //  YOUR DISCORD  (edit the 3 lines below, leave "" for what you don't use)
 //  username : your Discord username, shown on the site (e.g. "dreamsmurfs")
@@ -600,10 +627,10 @@
 //  invite   : optional link to your Discord server (e.g. "https://discord.gg/abc123")
 // ============================================================
 const DISCORD = {
-  username: "dreamsmurfs",
-  userId: "869333588938747954",
+  username: "YOUR_DISCORD_USERNAME",
+  userId: "",
   invite: "",
-  title: "Need Support? Add me on Discord"
+  title: "Interested in an account? Add me on Discord"
 };
 
 const RARITY_ORDER = ["EXALTED", "MYTHIC", "ULTIMATE", "LEGENDARY", "EPIC", "DEFAULT"];
@@ -1057,6 +1084,49 @@ function setupDiscord() {
 }
 setupDiscord();
 
+
+/* ---------- Last update notice ---------- */
+let skinsLastModified = null;   // fallback: Last-Modified header of skins_shards.json
+
+function timeAgo(date) {
+  const sec = Math.round((date.getTime() - Date.now()) / 1000);
+  const units = [["day", 86400], ["hour", 3600], ["minute", 60]];
+  const rtf = new Intl.RelativeTimeFormat("en", { numeric: "auto" });
+  for (const [unit, size] of units) {
+    if (Math.abs(sec) >= size) return rtf.format(Math.round(sec / size), unit);
+  }
+  return "just now";
+}
+
+async function showLastUpdate() {
+  let date = null;
+
+  // Best source: date of the last commit that changed skins_shards.json
+  try {
+    const r = await fetch(
+      "https://api.github.com/repos/" + GITHUB_REPO + "/commits?path=skins_shards.json&per_page=1",
+      { headers: { Accept: "application/vnd.github+json" } }
+    );
+    if (r.ok) {
+      const list = await r.json();
+      date = new Date(list[0].commit.committer.date);
+    }
+  } catch (e) { /* rate limit or offline: use the fallback below */ }
+
+  // Fallback: when the file was last published on the site
+  if ((!date || isNaN(date)) && skinsLastModified) date = new Date(skinsLastModified);
+  if (!date || isNaN(date)) return;
+
+  const exact = date.toLocaleString("en-GB", {
+    day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit"
+  });
+  $('updated-text').innerHTML =
+    "Last update: <strong>" + escapeHtml(exact) + "</strong> (" + escapeHtml(timeAgo(date)) + ")";
+  $('updated').classList.toggle('recent', Date.now() - date.getTime() < 48 * 3600 * 1000);
+  $('updated').title = date.toString();
+  $('updated').hidden = false;
+}
+
 /* ---------- Load data ---------- */
 // The timestamp + no-store make sure the latest files are always downloaded,
 // never an old copy kept by the browser or GitHub's CDN.
@@ -1064,6 +1134,7 @@ const fresh = url => fetch(url + '?v=' + Date.now(), { cache: 'no-store' });
 
 const skinsRequest = fresh('skins_shards.json').then(res => {
   if (!res.ok) throw new Error('file not found');
+  skinsLastModified = res.headers && res.headers.get ? res.headers.get('Last-Modified') : null;
   return res.json();
 });
 
@@ -1074,6 +1145,7 @@ const lanesRequest = fresh('champions_lanes.json')
 
 Promise.all([skinsRequest, lanesRequest])
   .then(([data, lanesData]) => {
+    showLastUpdate();
     hasLaneData = Object.keys(lanesData).length > 0;
     if (hasLaneData) buildMatchers(lanesData);
 
